@@ -1,0 +1,19 @@
+% Default for direct LaTeX builds. Make can override this before loading the CV.
+\providecommand{\CVPalette}{A}
+
+% Each row specifies the heading, divider and link colours in HTML hex.
+\newcommand{\definecvpalette}[4]{
+  \definecolor{heading#1}{HTML}{#2}
+  \definecolor{divider#1}{HTML}{#3}
+  \definecolor{links#1}{HTML}{#4}}
+\definecvpalette{A}{000000}{000000}{0000FF} % Classic
+\definecvpalette{B}{163B63}{6386A8}{185D94} % Navy
+\definecvpalette{C}{145343}{639587}{146751} % Pine
+\definecvpalette{D}{79253C}{BA7B8A}{922E48} % Burgundy
+\definecvpalette{E}{4A377D}{9185BC}{644497} % Iris
+\definecvpalette{F}{282624}{B79160}{85551D} % Charcoal and bronze
+
+\colorlet{heading}{heading\CVPalette}
+\colorlet{divider}{divider\CVPalette}
+\colorlet{links}{links\CVPalette}
+\colorlet{interestline}{heading!38!white}

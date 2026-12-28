@@ -4,6 +4,24 @@ Source for my LaTeX CV. The latest HTML version built from this repository is av
 - English version: [cv.zhaochi.ru](https://cv.zhaochi.ru)
 - Chinese version: [cv.zhaochi.ru/cn](https://cv.zhaochi.ru/cn)
 
+## Building the CV
+
+Run `make` to build all three languages in **A (Classic)**. The root PDFs
+are used for publication. English uses pdfLaTeX, and Chinese and Russian
+use XeLaTeX with STSong, Heiti SC and Times New Roman.
+
+| Command | Output |
+| --- | --- |
+| `make` | `cv.pdf`, `cv_cn.pdf` and `cv_ru.pdf` |
+| `make cv`, `make cn` or `make ru` | One language |
+| `make PALETTE=B` | Three previews in `build/colors/B/` |
+| `make cv PALETTE=F` | English preview in `build/colors/F/cv.pdf` |
+| `make palettes` | All 18 PDFs under `build/colors/A/` through `build/colors/F/` and A in the root |
+
+[cv-palettes.tex](cv-palettes.tex) defines A (Classic), B (Navy), C (Pine),
+D (Burgundy), E (Iris) and F (Charcoal and bronze). Direct compilation
+also defaults to A. Choosing B through F with Make leaves the root PDFs unchanged.
+
 ## Pre-commit Hooks
 
 This repository uses the [pre-commit](https://pre-commit.com/) package manager to run hooks before each commit.

@@ -1,8 +1,8 @@
 # Local latexmk configuration for this project
 # This file tells latexmk how to compile each document
 
-# For cv_cn.tex, use xelatex
-if ($ARGV[0] =~ /cv_cn\.tex$/) {
+# Chinese and Russian use system fonts through XeLaTeX.
+if (grep { /cv_(cn|ru)(?:\.tex)?$/ } @ARGV) {
     $pdf_mode = 5;  # Use xelatex
     $pdflatex = 'xelatex %O %S';
 } else {

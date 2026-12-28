@@ -1,162 +1,30 @@
-% vim: set filetype=tex :
 % !TEX program = xelatex
-%-------------------------
-% Resume in Latex
-% Based off of: https://github.com/sb2nov/resume
-% License : MIT
-%------------------------
-
 \documentclass[letterpaper,10pt,fontset=none]{ctexart}
-
-\usepackage{latexsym}
-\usepackage{fontawesome5}
-\usepackage[empty]{fullpage}
-\usepackage{titlesec}
-\usepackage{marvosym}
-\usepackage[usenames,dvipsnames]{color}
-\usepackage{verbatim}
-\usepackage{enumitem}
-\usepackage[hidelinks]{hyperref}
-\usepackage{fancyhdr}
-\usepackage{tabularx}
-\usepackage[super]{nth}
-\usepackage{booktabs}
-\usepackage{xifthen}
-
-%----------FONT OPTIONS----------
-% Set Chinese fonts for macOS
-% Using system Chinese fonts available on macOS
+\usepackage{cv-layout}
 \setCJKmainfont{STSong}[BoldFont={Heiti SC},ItalicFont=STSong,ItalicFeatures={FakeSlant=0.2}]
 \setCJKsansfont{Heiti SC}
 \setCJKmonofont{STSong}
-% Alternative fonts if above don't work:
-% \setCJKmainfont{Songti SC}[BoldFont=Heiti SC,ItalicFont=Kaiti SC]
 \linespread{1.0}
 
-\pagestyle{fancy}
-\fancyhf{} % clear all header and footer fields
-\fancyfoot{}
-\fancyhead{}
-\renewcommand{\headrulewidth}{0pt}
-\renewcommand{\footrulewidth}{0pt}
-
-% Adjust margins
-\addtolength{\oddsidemargin}{-0.5in}
-\addtolength{\evensidemargin}{-0.5in}
-\addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-.5in}
-\addtolength{\textheight}{0.85in}
-\setlength{\headwidth}{\textwidth}
-\setlength{\footskip}{14pt}
-
-\urlstyle{same}
-% defines one's email
-% usage: \email{<email>}
-\newcommand{\email}[1]{\faEnvelope\ \href{mailto:#1}{#1}}
-% defines one's phone
-% usage: \phone{<phone>}
-\newcommand{\phone}[1]{\faPhone\ {#1}}
-% defines one's linkedin
-% usage: \linkedin{<linkedin>}
-\newcommand{\linkedin}[1]{\href{#1}{\faLinkedin}}
-% defines one's GitHub
-% usage: \github{<github>}
-\newcommand{\github}[1]{\href{#1}{\faGithub}}
-
-% defines one's homepage
-% usage: \homepage{<homepage>}
-\newcommand{\homepage}[2][]{\faLink\ 
-  \ifthenelse{\isempty{#1}}%
-    {\href{#2}{#2}}
-    {\href{#2}{#1}}}
-\newcommand{\researchgate}[1]{\href{#1}{\faResearchgate}}
-\newcommand{\orcid}[1]{\href{#1}{\faOrcid}}
-
-\raggedbottom
-\raggedright
-\setlength{\tabcolsep}{0in}
-
-% Sections formatting
-\titleformat{\section}{
-  \vspace{-4pt}\scshape\raggedright\large
-}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
-
-% Ensure that generate pdf is machine readable/ATS parsable
-% \pdfgentounicode=1
-
-%-------------------------
-% Custom commands
-\newcommand{\link}[2]{\href{#1}{\color{blue}\underline{#2}}}
-
-\newcommand{\resumeItem}[1]{
-  \item\small{
-    {#1 \vspace{-2pt}}
-  }
-}
-
-\newcommand{\resumeSubheading}[4]{
-  \vspace{-2pt}\item
-  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
-    \textbf{#1} & #2 \\
-    \textit{\small#3} & \textit{\small #4} \\
-  \end{tabular*}\vspace{-7pt}
-}
-
-\newcommand{\resumeSubSubheading}[2]{
-  \item
-  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-    \textit{\small#1} & \textit{\small #2} \\
-  \end{tabular*}\vspace{-7pt}
-}
-
-\newcommand{\resumeProjectHeading}[2]{
-  \item
-  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-    \small#1 & #2 \\
-  \end{tabular*}\vspace{-7pt}
-}
-
-\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
-
-\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
-
-\newenvironment{resumeSubHeadingList}{\begin{itemize}[leftmargin=0.15in, label={}]}{\end{itemize}}
-\newenvironment{resumeItemList}{\begin{itemize}[itemsep=1pt]}{\end{itemize}}
-\newenvironment{resumeItemSubList}{\begin{itemize}\setlength\itemsep{0.4em}}{\end{itemize}\vspace{-5pt}}
-
-\newcommand{\awardsTable}[1]{
-	\begin{tabularx}{\textwidth}{l @{\extracolsep{\fill}} *{4}{l}}
-	\emph{奖项名称}	& \emph{获奖等级}	& \emph{级别}	& \emph{颁发单位} & \emph{年份}       \\
-	\midrule\midrule
-	#1
-	\end{tabularx}
-}
-\newcommand{\awardsTableRow}[5]{#1 & #2 & #3 & #4 & #5}
+\newcommand{\forthcoming}{待刊}
+\input{cv-papers.tex}
+\renewcommand{\awardsHeader}{\emph{奖项名称} & \emph{获奖等级} & \emph{级别} & \emph{颁发单位} & \emph{年份}}
 
 \fancyfoot[L]{
-  \small \LaTeX\ 源码: \link{https://github.com/vectorsss/cv}{github.com/vectorsss/cv} $|$ 
+  \small \LaTeX\ 源码: \link{https://github.com/vectorsss/cv}{github.com/vectorsss/cv} $|$
   网页版: \link{https://cv.zhaochi.ru/cn}{cv.zhaochi.ru/cn}
 }
-
-\renewcommand\footrule{\hrule width\textwidth}
-
-%-------------------------------------------
-%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
 \fancyfoot[R]{\footnotesize\itshape 编译日期：\today{}}
 
 \begin{document}
-\begin{center}
-  \textbf{\huge \scshape 赵驰} \\ \vspace{1pt}
-  \small \email{vector.zhaochi@gmail.com} $|$ \homepage[zhaochi.net]{https://zhaochi.net} $|$ \linkedin{https://www.linkedin.com/in/dandanv5} $|$ \github{https://github.com/vectorsss} $|$
-  \researchgate{https://www.researchgate.net/profile/Chi-Zhao-4} $|$ \orcid{https://orcid.org/0000-0002-1166-7578}
-\end{center}
+\cvheader{赵驰}
 
 \section{研究简介}
 \begin{itemize}[leftmargin=0.15in, rightmargin=0.1in, label={}, topsep=3pt]
-  \item\small 我从事应用数学研究，主要方向是博弈论、可解释人工智能、观点动力学和 AI for Science。
-        我开发用于数学发现的\href{https://loopgt.zhaochi.net}{开源 AI 智能体}，并用神经算子反演固体力学中的材料参数。
-        我有四年工业研发经验，主要从事数据压缩、深度学习和软件性能优化。
+  \item\small\begin{cvprofile}我从事应用数学研究，主要方向是博弈论、可解释人工智能、观点动力学和 AI for Science。
+          我开发用于数学发现的\href{https://loopgt.zhaochi.net}{开源 AI 智能体}，并用神经算子反演固体力学中的材料参数。
+          我有四年工业研发经验，主要从事数据压缩、深度学习和软件性能优化。
+        \end{cvprofile}
 \end{itemize}
 
 \section{教育经历}
@@ -177,7 +45,7 @@
 
   \resumeSubheading
     {延安大学}{2015.09 -- 2019.06}
-    {计算机科学学士（GPA：3.1/4.0）}{中国，延安}
+    {计算机科学学士}{中国，延安}
 \end{resumeSubHeadingList}
 
 \section{工作经历}
@@ -272,31 +140,31 @@
 
   \resumeProjectHeading{
     \link{https://github.com/protium-data/protium}{\textbf{Protium}} $|$
-    \emph{Rust $\cdot$ 列式存储 $\cdot$ DataFusion $\cdot$ DuckDB}}{}
+    \emph{Rust $\cdot$ 列式存储 $\cdot$ DataFusion $\cdot$
+          DuckDB}}{\small\protiumsite{项目主页}}
   \begin{resumeItemList}
-    \resumeItem{按列选择编码方案的列式文件格式，支持 SQL 查询，可跳过不满足筛选条件的数据块。}
+    \resumeItem{支持 SQL 查询的列式文件格式。在 \link{https://github.com/protium-data/protium\#readme}{DoNext 的 11 张表上测试}，文件比 Parquet 小 \textbf{33\%--83\%}。}
   \end{resumeItemList}
 \end{resumeSubHeadingList}
 
 \section{技能}
 \begin{itemize}[leftmargin=0.15in, label={}]
   \small{\item{
-        \textbf{编程语言}{：Python $\cdot$ C/C++ $\cdot$ Go $\cdot$ Rust $\cdot$ Matlab/Octave $\cdot$ Julia $\cdot$ R $\cdot$ SQL $\cdot$ \LaTeX} \\
-        \textbf{机器学习库}{：Tensorflow $\cdot$  PyTorch $\cdot$ Keras $\cdot$  Scikit-Learn} \\
+        \textbf{编程语言}{：Python $\cdot$ C/C++ $\cdot$ Go $\cdot$ Rust $\cdot$ MATLAB/Octave $\cdot$ Julia $\cdot$ R $\cdot$ SQL $\cdot$ \LaTeX} \\
+        \textbf{机器学习库}{：TensorFlow $\cdot$  PyTorch $\cdot$ Keras $\cdot$  scikit-learn} \\
         \textbf{开发工具}{：Git $\cdot$ Docker $\cdot$  谷歌云平台 $\cdot$ Claude Code $\cdot$ OpenAI Codex} \\
-        \textbf{操作系统}{：Windows $\cdot$ MacOS $\cdot$ Arch Linux} \\
-        \textbf{语言能力}{：中文（母语），英语（流利）}
+        \textbf{语言能力}{：中文（母语）、英语（流利）、俄语（流利）}
         }}
 \end{itemize}
 
 \section{研究兴趣}
 \begin{itemize}[leftmargin=0.15in, label={}]
   \item\small
-        \textbf{博弈论与可解释人工智能} --- 合作博弈、Shapley 值、特征归因 \\
-        \textbf{观点动力学} --- 图算法、共识形成、观点极化、社会网络干预 \\
-        \textbf{AI for Science} --- 自动化科学发现、形式化验证、算子学习 \\
-        \textbf{数据压缩} --- 列式存储、自适应编码、时间序列压缩 \\
-        \textbf{自然语言处理与机器学习} --- 大语言模型、智能体编排、幻觉检测、强化学习、分布式优化
+        \textbf{博弈论与可解释人工智能}\interestsep 合作博弈、Shapley 值、特征归因 \\
+        \textbf{观点动力学}\interestsep 图算法、共识形成、观点极化、社会网络干预 \\
+        \textbf{AI for Science}\interestsep 自动化科学发现、形式化验证、算子学习 \\
+        \textbf{数据压缩}\interestsep 列式存储、自适应编码、时间序列压缩 \\
+        \textbf{自然语言处理与机器学习}\interestsep 大语言模型、智能体编排、幻觉检测、强化学习、分布式优化
 \end{itemize}
 
 \section{教学经历}
@@ -305,50 +173,23 @@
   \resumeSubheading{优化、预测与工业人工智能}{俄罗斯，圣彼得堡}{讲师}{2026年}
   \resumeSubheading{深度学习}{俄罗斯，圣彼得堡}{讲师}{2026年}
   \resumeSubheading{机器学习}{俄罗斯，圣彼得堡}{讲师}{2026年}
+  \resumeSubheading{统计决策与计量经济学}{俄罗斯，圣彼得堡}{讲师}{2026年}
   \resumeSubheading{高级经济学}{俄罗斯，圣彼得堡}{讲师}{2025、2026年}
   \resumeSubheading{R语言应用统计}{俄罗斯，圣彼得堡}{助教}{2024年}
   \resumeSubheading{统计决策与计量经济学}{俄罗斯，圣彼得堡}{助教}{2022年}
 \end{resumeSubHeadingList}
 
 \section{学术服务}
-\begin{resumeSubHeadingList}
-  \resumeProjectHeading{{\bf 期刊和会议审稿人}}{}
-  \begin{resumeItemList}
-    \resumeItem{Engineering Applications of Artificial Intelligence (EAAI)}
-    \resumeItem{Group Decision and Negotiation (GDN)}
-    \resumeItem{Dynamic Games and Applications (DGAA)}
-    \resumeItem{Humanities and Social Sciences Communications (HSSCOMMS)}
-    \resumeItem{International Conference On Computational Optimization (ICOMP)}
-  \end{resumeItemList}
+\begin{resumeSubHeadingList}\item\small
+        \reviewvenues{期刊审稿}{会议审稿}
 \end{resumeSubHeadingList}
 \section{精选论文}
 \endgroup
 \begin{enumerate}[itemsep=2pt,parsep=0pt]
-  \fontsize{10}{10.5}\selectfont
-  \item \textbf{Zhao C.}, Chelnokova A.
-        \href{https://arxiv.org/abs/2612.10514}{When More Honesty Hurts: Robust
-          Interventions in Public-Private Opinion Networks} //
-        {\it Proceedings of the AAAI Conference on Artificial Intelligence}
-        (AAAI-27). -- 2027. -- To appear.
-  \item Zhang Y., \textbf{Zhao C.}, Zhao S., Xu Z., Huang F., Petrov Yu. V.
-        \href{https://doi.org/10.1016/j.ijplas.2026.104835}{Physics-verified
-        operator-learning-assisted inverse parameter identification of
-        path-dependent plasticity} // {\it International Journal of
-        Plasticity.} -- 2026. -- Dec. -- Vol. 207, 104835. {\bf (Q1, IF (2025):
-        15.4)}
-  \item Liu J., \textbf{Zhao C.}, Parilina E. M. Feature importance methods for
-        linear regression model. // {\it Applied Intelligence.} -- 2026. --
-        Jul. -- Vol. 56, no. 10. -- P. 332-356. {\bf (Q2, IF (2025): 3.5)}
-  \item \textbf{Zhao C.}, Liu J., Parilina E. M. Strategic inputs: feature selection from game-theoretic perspective. // {\it arXiv preprint arXiv:2510.24982.} -- 2025.
-  \item \textbf{Zhao C.}, Liu J., Parilina E. M. The Shapley Value Contribution to Explainable Artificial Intelligence: A Comprehensive Survey // {\it Dynamic Games and Applications.} -- 2025. -- Oct. -- P. 1-38. {\bf (Q2, IF (2025): 1.3)}
-  \item \textbf{Zhao C.}, Liu J., Parilina E. M. Complete-to-Sparse: A Novel Graph Construction Strategy for Efficient ShapG // {\it Mathematical Optimization Theory and Operations Research}. -- Cham : Springer Nature Switzerland. -- 2025. -- P. 180–194.
-  \item \textbf{Zhao C.}, Liu J., Parilina E. M. ShapG: new feature importance method based on the Shapley value // {\it Engineering Applications of Artificial Intelligence.} -- 2025. -- May. -- Vol. 148, 110409. {\bf (Q1, IF: 8.0)}
-  \item \textbf{Zhao C.}, Parilina E. M. Centrality measures and opinion dynamics in two-layer networks with replica nodes // {\it Computers and Operations Research.} -- 2026. -- Jan. -- Vol. 185, 107245. {\bf (Q1, IF: 4.3)}
-  \item \textbf{Zhao C.}, Parilina E. M. Analysis of consensus time and winning rate in two-layer networks with hypocrisy of different structures // {\it Vestnik of Saint Petersburg University. Applied Mathematics. Computer Science. Control Processes.} -- 2024. -- Vol. 20, no. 2. -- P. 170-192.
-  \item \textbf{Zhao C.}, Parilina E. M. Opinion Dynamics in Two-Layer Networks with Hypocrisy // {\it Journal of the Operations Research Society of China}. -- 2024. -- Mar. -- Vol. 12, no. 1. -- P. 109-132. {\bf (Q2, IF (2025): 1.0)}
-  \item \textbf{Zhao C.}, Parilina E. M. Network Structure Properties and Opinion Dynamics in Two-Layer Networks with Hypocrisy // {\it Mathematical Optimization Theory and Operations Research}. -- Cham : Springer Nature Switzerland. -- 2024. -- P. 300-314.
-  \item \textbf{Zhao C.}, Parilina E. M. Consensus time and winning rate based on simulations in two-layer networks with hypocrisy // {\it 2023 7th Scientific School Dynamics of Complex Networks and their Applications (DCNA).} -- 2023. -- P. 68-71.
+  \fontsize{10}{10.5}\selectfont\interlinepenalty=10000
+  \featuredPapers\otherPapers\preprints
 \end{enumerate}
+\titlespacing*{\section}{0pt}{11pt}{2.3ex}
 
 \section{会议经历}
 \begin{resumeSubHeadingList}
@@ -366,7 +207,7 @@
   \resumeSubheading{Mathematical Optimization Theory and Operations Research
                     (MOTOR 2025)}{Novosibirsk, Russia}{Oral Presentation}{July.
                     07 - 11, 2025}
-  \resumeSubheading{Game Theory and Management (GTM 2025)}{Saint-Petersburg,
+  \resumeSubheading{Game Theory and Management (GTM 2025)}{Saint Petersburg,
                     Russia}{Oral Presentation}{July. 2 - 4, 2025}
   \resumeSubheading{\nth{14} International Society of Dynamic Games (ISDG) Workshop}{Yerevan, Armenia}{Oral Presentation}{June. 11 - 13, 2025}
   \resumeSubheading{International Conference On Computational Optimization
@@ -375,16 +216,16 @@
   \resumeSubheading{Mathematical Optimization Theory and Operations Research
                     (MOTOR 2024)}{Omsk, Russia}{Oral Presentation}{June. 30 -
                     July. 06, 2024}
-  \resumeSubheading{Game Theory and Management (GTM 2024)}{Saint-Petersburg,
+  \resumeSubheading{Game Theory and Management (GTM 2024)}{Saint Petersburg,
                     Russia}{Oral Presentation}{June. 26 - 28, 2024}
   \resumeSubheading{Dynamics of Complex Networks and their Applications (DCNA
                     2023)}{Kaliningrad, Russia}{Poster Presentation}{Sep. 18 -
                     20, 2023}
-  \resumeSubheading{Game Theory and Management (GTM 2023)}{Saint-Petersburg,
+  \resumeSubheading{Game Theory and Management (GTM 2023)}{Saint Petersburg,
                     Russia}{Oral Presentation}{June. 28 - 30, 2023}
-    % \resumeSubheading{Control Processes and Stability 2022}{Saint-Petersburg,
+    % \resumeSubheading{Control Processes and Stability 2022}{Saint Petersburg,
     % Russia}{Oral Presentation}{Apr. 4 - 8, 2022} \resumeSubheading{Control
-    % Processes and Stability 2021}{Saint-Petersburg, Russia}{Oral
+    % Processes and Stability 2021}{Saint Petersburg, Russia}{Oral
     % Presentation}{Apr. 5 - 9, 2021} \resumeSubheading{The Computing Conference
     % 2017}{Hangzhou, China}{Visitor}{Oct. 11 - 14, 2017}
     % \resumeSubheading{Yiban Developer Conference 2017}{Shanghai,
@@ -394,15 +235,13 @@
 
 \section{荣誉与奖项}
 \setlength{\tabcolsep}{6.0pt}
-\renewcommand{\arraystretch}{1.1}
+\renewcommand{\arraystretch}{1.02}
 \fontsize{8.5}{11}\selectfont
 \awardsTable{
-  \awardsTableRow{AIJ Contest 2026 Guardian of Truth赛道}{第一名}{全球}{Sber（AI
-                  Journey）}{2026年11月} \\
-  \awardsTableRow{第二届IMC挑战赛}{三等奖}{全球}{华为公司}{2026年08月} \\
+  \awardsTableRow{\aijnews{AI Journey（Guardian of Truth 赛道）}}{团队第一名}{全球}{Sber}{2026年11月} \\
+  \awardsTableRow{第二届 IMC 挑战赛 B 题}{三等奖}{全球}{华为公司\enspace \imcfirst{第一轮} $|$ \imcsecond{第二轮}}{2026年08月} \\
   \awardsTableRow{杰出贡献者}{-}{华为公司}{华为切比雪夫研究中心 ADN AI实验室}{2025年12月} \\
-  \awardsTableRow{AI4OPT竞赛最佳论文}{\nth{1}}{ICOMP 2025}{ICOMP 2025会议组委会}{2025年10月}
-                  \\
+  \awardsTableRow{\aioptnews{AI4OPT 竞赛最佳论文奖}}{第一名}{ASCOMP}{ASCOMP 秋季学校}{2025年10月} \\
   \awardsTableRow{公共开发之星}{-}{华为公司}{公共开发部}{2024年10月} \\
   \awardsTableRow{公共开发之星}{-}{华为公司}{公共开发部}{2023年06月} \\
   \awardsTableRow{公共开发之星}{-}{华为公司}{公共开发部}{2022年10月} \\

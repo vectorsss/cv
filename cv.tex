@@ -1,165 +1,29 @@
-%-------------------------
-% Resume in Latex
-% Based off of: https://github.com/sb2nov/resume
-% License : MIT
-%------------------------
-
+% !TEX program = pdflatex
 \documentclass[letterpaper,10pt]{article}
-
-\usepackage{latexsym}
-\usepackage{fontawesome5}
-\usepackage[empty]{fullpage}
-\usepackage{titlesec}
-\usepackage{marvosym}
-\usepackage[usenames,dvipsnames]{color}
-\usepackage{verbatim}
-\usepackage{enumitem}
-\usepackage[hidelinks]{hyperref}
-\usepackage{fancyhdr}
+\usepackage{cv-layout}
 \usepackage[english]{babel}
-\usepackage{tabularx}
-\usepackage[super]{nth}
-\usepackage{booktabs}
-\usepackage{xifthen}
 
-%----------FONT OPTIONS----------
-% sans-serif
-% \usepackage[sfdefault]{FiraSans}
-% \usepackage[sfdefault]{roboto}
-% \usepackage[sfdefault]{noto-sans}
-% \usepackage[default]{sourcesanspro}
-
-% serif
-% \usepackage{CormorantGaramond}
-% \usepackage{charter}
-
-\pagestyle{fancy}
-\fancyhf{} % clear all header and footer fields
-\fancyfoot{}
-\fancyhead{}
-\renewcommand{\headrulewidth}{0pt}
-\renewcommand{\footrulewidth}{0pt}
-
-% Adjust margins
-\addtolength{\oddsidemargin}{-0.5in}
-\addtolength{\evensidemargin}{-0.5in}
-\addtolength{\textwidth}{1in}
-\addtolength{\topmargin}{-.5in}
-\addtolength{\textheight}{0.85in}
-\setlength{\headwidth}{\textwidth}
-\setlength{\footskip}{14pt}
-
-\urlstyle{same}
-% defines one's email
-% usage: \email{<email>}
-\newcommand{\email}[1]{\faEnvelope\ \href{mailto:#1}{#1}}
-% defines one's phone
-% usage: \phone{<phone>}
-\newcommand{\phone}[1]{\faPhone\ {#1}}
-% defines one's linkedin
-% usage: \linkedin{<linkedin>}
-\newcommand{\linkedin}[1]{\href{#1}{\faLinkedin}}
-% defines one's GitHub
-% usage: \github{<github>}
-\newcommand{\github}[1]{\href{#1}{\faGithub}}
-
-% defines one's homepage
-% usage: \homepage{<homepage>}
-\newcommand{\homepage}[2][]{\faLink\ 
-  \ifthenelse{\isempty{#1}}%
-    {\href{#2}{#2}}
-    {\href{#2}{#1}}}
-\newcommand{\researchgate}[1]{\href{#1}{\faResearchgate}}
-\newcommand{\orcid}[1]{\href{#1}{\faOrcid}}
-
-\raggedbottom
-\raggedright
-\setlength{\tabcolsep}{0in}
-
-% Sections formatting
-\titleformat{\section}{
-  \vspace{-4pt}\scshape\raggedright\large
-}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
-
-% Ensure that generate pdf is machine readable/ATS parsable
-% \pdfgentounicode=1
-
-%-------------------------
-% Custom commands
-\newcommand{\link}[2]{\href{#1}{\color{blue}\underline{#2}}}
-
-\newcommand{\resumeItem}[1]{
-  \item\small{
-    {#1 \vspace{-2pt}}
-  }
-}
-
-\newcommand{\resumeSubheading}[4]{
-  \vspace{-2pt}\item
-  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
-    \textbf{#1} & #2 \\
-    \textit{\small#3} & \textit{\small #4} \\
-  \end{tabular*}\vspace{-7pt}
-}
-
-\newcommand{\resumeSubSubheading}[2]{
-  \item
-  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-    \textit{\small#1} & \textit{\small #2} \\
-  \end{tabular*}\vspace{-7pt}
-}
-
-\newcommand{\resumeProjectHeading}[2]{
-  \item
-  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-    \small#1 & #2 \\
-  \end{tabular*}\vspace{-7pt}
-}
-
-\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
-
-\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
-
-\newenvironment{resumeSubHeadingList}{\begin{itemize}[leftmargin=0.15in, label={}]}{\end{itemize}}
-\newenvironment{resumeItemList}{\begin{itemize}[itemsep=1pt]}{\end{itemize}}
-\newenvironment{resumeItemSubList}{\begin{itemize}\setlength\itemsep{0.4em}}{\end{itemize}\vspace{-5pt}}
-
-\newcommand{\awardsTable}[1]{
-  \begin{tabularx}{\textwidth}{l @{\extracolsep{\fill}} *{4}{l}}
-	\emph{Name}	& \emph{Placing}	& \emph{Scope}	& \emph{Awarder} & \emph{Year}       \\
-	\midrule\midrule
-	#1
-	\end{tabularx}
-}
-\newcommand{\awardsTableRow}[5]{#1 & #2 & #3 & #4 & #5}
+\newcommand{\forthcoming}{To appear}
+\input{cv-papers.tex}
 
 \fancyfoot[L]{
-  \small \LaTeX\ Source: \link{https://github.com/vectorsss/cv}{github.com/vectorsss/cv} $|$ 
+  \small \LaTeX\ Source: \link{https://github.com/vectorsss/cv}{github.com/vectorsss/cv} $|$
   Web Version: \link{https://cv.zhaochi.ru}{cv.zhaochi.ru}
 }
-
-\renewcommand\footrule{\hrule width\textwidth}
-
-%-------------------------------------------
-%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
 \fancyfoot[R]{\footnotesize\itshape Compiled on \today{}.}
 
 \begin{document}
-\begin{center}
-  \textbf{\huge \scshape Chi Zhao (Vector)} \\ \vspace{1pt}
-  \small \email{vector.zhaochi@gmail.com} $|$ \homepage[zhaochi.net]{https://zhaochi.net} $|$ \linkedin{https://www.linkedin.com/in/dandanv5} $|$ \github{https://github.com/vectorsss} $|$
-  \researchgate{https://www.researchgate.net/profile/Chi-Zhao-4} $|$ \orcid{https://orcid.org/0000-0002-1166-7578}
-\end{center}
+\cvheader{Chi Zhao (Vector)}
 
 \begingroup
 \titlespacing*{\section}{0pt}{11pt}{2.3ex}
 \section{Research Profile}
 \begin{itemize}[leftmargin=0.15in, rightmargin=0.1in, label={}, topsep=3pt]
-  \item\small I am an applied mathematician working on game theory, explainable AI, opinion dynamics, and AI for science.
-        I develop \href{https://loopgt.zhaochi.net}{open-source AI agents} for mathematical discovery
-        and use neural operators to identify material parameters in solid mechanics.
-        I have four years of industrial R\&D experience in data compression, deep learning, and software performance optimization.
+  \item\small\begin{cvprofile}I am an applied mathematician working on game theory, explainable AI, opinion dynamics, and AI for science.
+          I develop \href{https://loopgt.zhaochi.net}{open-source AI agents} for mathematical discovery
+          and use neural operators to identify material parameters in solid mechanics.
+          I have four years of industrial R\&D experience in data compression, deep learning, and software performance optimization.
+        \end{cvprofile}
 \end{itemize}
 
 \section{Education}
@@ -180,7 +44,7 @@
 
   \resumeSubheading
     {Yanan University}{2015 -- 2019}
-    {B.S. in Computer Science (GPA: 3.1/4.0)}{Yanan, China}
+    {B.S. in Computer Science}{Yanan, China}
 \end{resumeSubHeadingList}
 
 \setlist[itemize,1]{itemsep=2pt}
@@ -289,87 +153,63 @@
   \end{resumeItemList}
   \resumeProjectHeading{
     \link{https://github.com/protium-data/protium}{\textbf{Protium}} $|$
-    \emph{Rust $\cdot$ columnar storage $\cdot$ DataFusion $\cdot$ DuckDB}}{}
+    \emph{Rust $\cdot$ columnar storage $\cdot$ DataFusion $\cdot$
+          DuckDB}}{\small\protiumsite{Project site}}
   \begin{resumeItemList}
-    \resumeItem{Columnar format with per-column encoding selection and SQL
-                filters that skip irrelevant data blocks.}
+    \resumeItem{Columnar format with SQL filtering. In
+                \link{https://github.com/protium-data/protium\#readme}{benchmarks
+                on 11 DoNext tables}, files were \textbf{33--83\% smaller} than
+                Parquet files.}
   \end{resumeItemList}
 \end{resumeSubHeadingList}
 
 \section{Skills}
 \begin{itemize}[leftmargin=0.15in, label={}]
   \small{\item{
-        \textbf{Programming}{: Python $\cdot$ C/C++ $\cdot$ Go $\cdot$ Rust $\cdot$ Matlab/Octave $\cdot$ Julia $\cdot$ R $\cdot$ SQL $\cdot$ \LaTeX} \\
-        \textbf{ML Libraries}{: Tensorflow $\cdot$  PyTorch $\cdot$ Keras $\cdot$  Scikit-Learn} \\
+        \textbf{Programming}{: Python $\cdot$ C/C++ $\cdot$ Go $\cdot$ Rust $\cdot$ MATLAB/Octave $\cdot$ Julia $\cdot$ R $\cdot$ SQL $\cdot$ \LaTeX} \\
+        \textbf{ML Libraries}{: TensorFlow $\cdot$  PyTorch $\cdot$ Keras $\cdot$  scikit-learn} \\
         \textbf{Developer Tools}{: Git $\cdot$ Docker $\cdot$  Google Cloud Platform $\cdot$ Claude Code $\cdot$ OpenAI Codex} \\
-        \textbf{OS}{: Windows $\cdot$ MacOS $\cdot$ Arch Linux} \\
-        \textbf{Languages}{: Chinese (native), and English (professional working proficiency)}
+        \textbf{Languages}{: Chinese (native), English (professional working proficiency), Russian (fluent)}
         }}
 \end{itemize}
 
 \section{Research Interests}
 \begin{itemize}[leftmargin=0.15in, label={}]
   \item\small
-        \textbf{Game Theory and Explainable AI} --- Cooperative games, Shapley values, feature attribution \\
-        \textbf{Opinion Dynamics} --- Graph algorithms, consensus, polarization, interventions in social networks \\
-        \textbf{AI for Science} --- Automated scientific discovery, formal verification, operator learning \\
-        \textbf{Data Compression} --- Columnar storage, adaptive encoding, time-series compression \\
-        \textbf{NLP and ML} --- LLMs, agent orchestration, hallucination detection, reinforcement learning, distributed optimization
+        \textbf{Game Theory and Explainable AI}\interestsep Cooperative games, Shapley values, feature attribution \\
+        \textbf{Opinion Dynamics}\interestsep Graph algorithms, consensus, polarization, interventions in social networks \\
+        \textbf{AI for Science}\interestsep Automated scientific discovery, formal verification, operator learning \\
+        \textbf{Data Compression}\interestsep Columnar storage, adaptive encoding, time-series compression \\
+        \textbf{NLP and ML}\interestsep LLMs, agent orchestration, hallucination detection, reinforcement learning, distributed optimization
 \end{itemize}
 
 \section{Teaching}
 \begin{resumeSubHeadingList}
   \setlength{\itemsep}{1pt}
   \resumeSubheading{Optimization, Forecasting and Artificial Intelligence in
-                    Industry}{Saint-Petersburg, Russia}{Lecturer}{2026}
-  \resumeSubheading{Deep Learning}{Saint-Petersburg, Russia}{Lecturer}{2026}
-  \resumeSubheading{Machine Learning}{Saint-Petersburg, Russia}{Lecturer}{2026}
-  \resumeSubheading{Advanced Economics}{Saint-Petersburg,
+                    Industry}{Saint Petersburg, Russia}{Lecturer}{2026}
+  \resumeSubheading{Deep Learning}{Saint Petersburg, Russia}{Lecturer}{2026}
+  \resumeSubheading{Machine Learning}{Saint Petersburg, Russia}{Lecturer}{2026}
+  \resumeSubheading{Statistical Decisions and Econometrics}{Saint Petersburg,
+                    Russia}{Lecturer}{2026}
+  \resumeSubheading{Advanced Economics}{Saint Petersburg,
                     Russia}{Lecturer}{2025, 2026}
-  \resumeSubheading{Applied Statistics in R}{Saint-Petersburg, Russia}{Teaching
-                    assistant}{2024}
-  \resumeSubheading{Statistical Decisions and Econometrics}{Saint-Petersburg,
-                    Russia}{Teaching assistant}{2022}
+  \resumeSubheading{Applied Statistics in R}{Saint Petersburg, Russia}{Teaching
+                    Assistant}{2024}
+  \resumeSubheading{Statistical Decisions and Econometrics}{Saint Petersburg,
+                    Russia}{Teaching Assistant}{2022}
 \end{resumeSubHeadingList}
-\section{Community service}
-\begin{resumeSubHeadingList}
-  \resumeProjectHeading{{\bf Reviewer for journals and conferences}}{}
-  \begin{resumeItemList}
-    \resumeItem{Engineering Applications of Artificial Intelligence (EAAI)}
-    \resumeItem{Group Decision and Negotiation (GDN)}
-    \resumeItem{Dynamic Games and Applications (DGAA)}
-    \resumeItem{Humanities and Social Sciences Communications (HSSCOMMS)}
-    \resumeItem{International Conference On Computational Optimization (ICOMP)}
-  \end{resumeItemList}
+\section{Academic Service}
+\begin{resumeSubHeadingList}\item\small
+        \reviewvenues{Journal reviewer}{Conference reviewer}
 \end{resumeSubHeadingList}
 \section{Selected Publications}
 \endgroup
 \begin{enumerate}[itemsep=2pt,parsep=0pt]
-  \fontsize{10}{10.5}\selectfont
-  \item \textbf{Zhao C.}, Chelnokova A.
-        \href{https://arxiv.org/abs/2612.10514}{When More Honesty Hurts: Robust
-          Interventions in Public-Private Opinion Networks} //
-        {\it Proceedings of the AAAI Conference on Artificial Intelligence}
-        (AAAI-27). -- 2027. -- To appear.
-  \item Zhang Y., \textbf{Zhao C.}, Zhao S., Xu Z., Huang F., Petrov Yu. V.
-        \href{https://doi.org/10.1016/j.ijplas.2026.104835}{Physics-verified
-        operator-learning-assisted inverse parameter identification of
-        path-dependent plasticity} // {\it International Journal of
-        Plasticity.} -- 2026. -- Dec. -- Vol. 207, 104835. {\bf (Q1, IF (2025):
-        15.4)}
-  \item Liu J., \textbf{Zhao C.}, Parilina E. M. Feature importance methods for
-        linear regression model. // {\it Applied Intelligence.} -- 2026. --
-        Jul. -- Vol. 56, no. 10. -- P. 332-356. {\bf (Q2, IF (2025): 3.5)}
-  \item \textbf{Zhao C.}, Liu J., Parilina E. M. Strategic inputs: feature selection from game-theoretic perspective. // {\it arXiv preprint arXiv:2510.24982.} -- 2025.
-  \item \textbf{Zhao C.}, Liu J., Parilina E. M. The Shapley Value Contribution to Explainable Artificial Intelligence: A Comprehensive Survey // {\it Dynamic Games and Applications.} -- 2025. -- Oct. -- P. 1-38. {\bf (Q2, IF (2025): 1.3)}
-  \item \textbf{Zhao C.}, Liu J., Parilina E. M. Complete-to-Sparse: A Novel Graph Construction Strategy for Efficient ShapG // {\it Mathematical Optimization Theory and Operations Research}. -- Cham : Springer Nature Switzerland. -- 2025. -- P. 180–194.
-  \item \textbf{Zhao C.}, Liu J., Parilina E. M. ShapG: new feature importance method based on the Shapley value // {\it Engineering Applications of Artificial Intelligence.} -- 2025. -- May. -- Vol. 148, 110409. {\bf (Q1, IF: 8.0)}
-  \item \textbf{Zhao C.}, Parilina E. M. Centrality measures and opinion dynamics in two-layer networks with replica nodes // {\it Computers and Operations Research.} -- 2026. -- Jan. -- Vol. 185, 107245. {\bf (Q1, IF: 4.3)}
-  \item \textbf{Zhao C.}, Parilina E. M. Analysis of consensus time and winning rate in two-layer networks with hypocrisy of different structures // {\it Vestnik of Saint Petersburg University. Applied Mathematics. Computer Science. Control Processes.} -- 2024. -- Vol. 20, no. 2. -- P. 170-192.
-  \item \textbf{Zhao C.}, Parilina E. M. Opinion Dynamics in Two-Layer Networks with Hypocrisy // {\it Journal of the Operations Research Society of China}. -- 2024. -- Mar. -- Vol. 12, no. 1. -- P. 109-132. {\bf (Q2, IF (2025): 1.0)}
-  \item \textbf{Zhao C.}, Parilina E. M. Network Structure Properties and Opinion Dynamics in Two-Layer Networks with Hypocrisy // {\it Mathematical Optimization Theory and Operations Research}. -- Cham : Springer Nature Switzerland. -- 2024. -- P. 300-314.
-  \item \textbf{Zhao C.}, Parilina E. M. Consensus time and winning rate based on simulations in two-layer networks with hypocrisy // {\it 2023 7th Scientific School Dynamics of Complex Networks and their Applications (DCNA).} -- 2023. -- P. 68-71.
+  \fontsize{10}{10.5}\selectfont\interlinepenalty=10000
+  \featuredPapers\otherPapers\preprints
 \end{enumerate}
+\titlespacing*{\section}{0pt}{11pt}{2.3ex}
 
 \section{Conferences}
 \begin{resumeSubHeadingList}
@@ -387,7 +227,7 @@
   \resumeSubheading{Mathematical Optimization Theory and Operations Research
                     (MOTOR 2025)}{Novosibirsk, Russia}{Oral Presentation}{July.
                     07 - 11, 2025}
-  \resumeSubheading{Game Theory and Management (GTM 2025)}{Saint-Petersburg,
+  \resumeSubheading{Game Theory and Management (GTM 2025)}{Saint Petersburg,
                     Russia}{Oral Presentation}{July. 2 - 4, 2025}
   \resumeSubheading{\nth{14} International Society of Dynamic Games (ISDG) Workshop}{Yerevan, Armenia}{Oral Presentation}{June. 11 - 13, 2025}
   \resumeSubheading{International Conference On Computational Optimization
@@ -396,16 +236,16 @@
   \resumeSubheading{Mathematical Optimization Theory and Operations Research
                     (MOTOR 2024)}{Omsk, Russia}{Oral Presentation}{June. 30 -
                     July. 06, 2024}
-  \resumeSubheading{Game Theory and Management (GTM 2024)}{Saint-Petersburg,
+  \resumeSubheading{Game Theory and Management (GTM 2024)}{Saint Petersburg,
                     Russia}{Oral Presentation}{June. 26 - 28, 2024}
   \resumeSubheading{Dynamics of Complex Networks and their Applications (DCNA
                     2023)}{Kaliningrad, Russia}{Poster Presentation}{Sep. 18 -
                     20, 2023}
-  \resumeSubheading{Game Theory and Management (GTM 2023)}{Saint-Petersburg,
+  \resumeSubheading{Game Theory and Management (GTM 2023)}{Saint Petersburg,
                     Russia}{Oral Presentation}{June. 28 - 30, 2023}
-    % \resumeSubheading{Control Processes and Stability 2022}{Saint-Petersburg,
+    % \resumeSubheading{Control Processes and Stability 2022}{Saint Petersburg,
     % Russia}{Oral Presentation}{Apr. 4 - 8, 2022} \resumeSubheading{Control
-    % Processes and Stability 2021}{Saint-Petersburg, Russia}{Oral
+    % Processes and Stability 2021}{Saint Petersburg, Russia}{Oral
     % Presentation}{Apr. 5 - 9, 2021} \resumeSubheading{The Computing Conference
     % 2017}{Hangzhou, China}{Visitor}{Oct. 11 - 14, 2017}
     % \resumeSubheading{Yiban Developer Conference 2017}{Shanghai,
@@ -415,16 +255,14 @@
 
 \section{Honours \& Awards}
 \setlength{\tabcolsep}{6.0pt}
-\renewcommand{\arraystretch}{1.1}
+\renewcommand{\arraystretch}{1.02}
 \fontsize{8.5}{11}\selectfont
 \awardsTable{
-  \awardsTableRow{AIJ Contest 2026 (Guardian of Truth)}{\nth{1}}{Global}{Sber
-                  (AI Journey)}{Nov. 2026} \\
-  \awardsTableRow{\nth{3} Prize in \nth{2} IMC Challenge}{\nth{3}}{Global}{Huawei Inc.}{Aug. 2026} \\
+  \awardsTableRow{\aijnews{AI Journey (Guardian of Truth)}}{1st (team)}{Global}{Sber}{Nov. 2026} \\
+  \awardsTableRow{2nd IMC Challenge (Problem B)}{3rd Prize}{Global}{Huawei\enspace \imcfirst{Round 1} $|$ \imcsecond{Round 2}}{Aug. 2026} \\
   \awardsTableRow{Outstanding contributor}{-}{Huawei Inc.}{Huawei Chebyshev
                   Research Center ADN AI Lab}{Dec. 2025} \\
-  \awardsTableRow{AI4OPT Competition Best Paper}{\nth{1}}{ICOMP 2025}{ICOMP
-                  2025 Conference Organizing Committee}{Oct. 2025} \\
+  \awardsTableRow{\aioptnews{AI4OPT Best Paper Award}}{1st}{ASCOMP}{ASCOMP Autumn School}{Oct. 2025} \\
   \awardsTableRow{General Development Star}{-}{Huawei Inc.}{General development
                   department}{Oct. 2024} \\
   \awardsTableRow{General Development Star}{-}{Huawei Inc.}{General development
