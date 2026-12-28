@@ -10,23 +10,37 @@
 
 \fancyfoot[L]{
   \small \LaTeX\ исходный код: \link{https://github.com/vectorsss/cv}{github.com/vectorsss/cv} $|$
-  Веб-версия: \link{https://cv.zhaochi.ru/ru}{cv.zhaochi.ru/ru}
+  Веб-версия: \link{https://cv.zhaochi.net/ru}{cv.zhaochi.net/ru}
 }
 \fancyfoot[R]{\footnotesize\itshape Дата компиляции: \today{}}
 
 \begin{document}
 \cvheader{Чжао Чи (Vector)}
 
-\begingroup
-\titlespacing*{\section}{0pt}{11pt}{2.3ex}
 \section{Научный профиль}
-\begin{itemize}[leftmargin=0.15in, rightmargin=0.1in, label={}, topsep=3pt]
+\begin{itemize}[leftmargin=0.15in, rightmargin=0.1in, label={}]
   \item\small\begin{cvprofile}Я математик-прикладник, исследую теорию игр, объяснимый ИИ, динамику мнений и применение ИИ в науке.
           Я разрабатываю \href{https://loopgt.zhaochi.net}{ИИ-агентов с открытым исходным кодом} для поиска новых математических результатов
           и применяю нейронные операторы для определения параметров материалов в механике твёрдого тела.
           Четыре года занимался промышленными НИОКР в области сжатия данных, глубокого обучения и оптимизации ПО.
         \end{cvprofile}
 \end{itemize}
+
+\section{Опыт работы}
+\begin{resumeSubHeadingList}
+  \resumeSubheading
+    {Санкт-Петербургский государственный университет}{Санкт-Петербург, Россия}
+    {Старший научный сотрудник, кафедра теории упругости им. Н. Ф. Морозова}{окт. 2026 -- н.в.}
+    \resumeSubSubheading
+    {Ассистент, кафедра искусственного интеллекта в системах управления}{дек. 2025 -- н.в.}
+  \resumeSubheading
+    {Huawei Inc.}{сент. 2021 -- дек. 2025}
+    {Инженер-исследователь}{Санкт-Петербург, Россия}
+  \resumeSubheading
+    {Wisedu Inc.}{сент. 2016 -- май 2019}
+    {Инженер-программист}{Яньань, Китай}
+
+\end{resumeSubHeadingList}
 
 \section{Образование}
 \begin{resumeSubHeadingList}
@@ -38,7 +52,7 @@
 
   \resumeSubheading
     {Санкт-Петербургский государственный университет}{сент. 2019 -- июнь 2021}
-    {Магистратура, прикладная математика и информатика (средний балл: 4,9/5,0)}{Санкт-Петербург, Россия}
+    {Магистратура, прикладная математика и информатика, диплом с отличием (средний балл: 4,9/5,0)}{Санкт-Петербург, Россия}
 
   \resumeSubheading
     {Пекинский технологический институт}{3 -- 28 июля 2017}
@@ -48,117 +62,6 @@
     {Яньаньский университет}{2015 -- 2019}
     {Бакалавриат, информатика}{Яньань, Китай}
 \end{resumeSubHeadingList}
-
-\setlist[itemize,1]{itemsep=2pt}
-\section{Опыт работы}
-\begin{resumeSubHeadingList}
-  \vspace{-2pt}\item
-        \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
-          \textbf{Санкт-Петербургский государственный университет} & Санкт-Петербург, Россия \\
-          \textit{\small Старший научный сотрудник, кафедра теории упругости им. Н. Ф. Морозова} & \textit{\small окт. 2026 -- н.в.} \\
-          \textit{\small Ассистент, кафедра искусственного интеллекта в системах управления} & \textit{\small дек. 2025 -- н.в.} \\
-        \end{tabular*}\vspace{-7pt}
-  \resumeSubheading
-    {Huawei Inc.}{сент. 2021 -- дек. 2025}
-    {Инженер-исследователь}{Санкт-Петербург, Россия}
-  \resumeSubheading
-    {Wisedu Inc.}{сент. 2016 -- май 2019}
-    {Инженер-программист}{Яньань, Китай}
-
-\end{resumeSubHeadingList}
-\setlist[itemize,1]{itemsep=2pt,parsep=2pt}
-\section{Научно-исследовательские проекты}
-\begin{resumeSubHeadingList}
-  \resumeSubheading
-    {Грант Российского научного фонда \link{https://rscf.ru/project/26-71-10019/}{№ 26-71-10019}}{2026--2027}
-    {Старший научный сотрудник}{Санкт-Петербург, Россия}
-    \begin{resumeItemList}
-      \resumeItem{Гибридные вычислительные методы и нейросетевые суррогаты для решения задач теории пластичности при высокоскоростном воздействии (этап 1).}
-    \end{resumeItemList}
-  \resumeSubheading
-    {Грант Российского научного фонда \link{https://rscf.ru/en/project/22-21-00346/}{№ 22-21-00346}}{2023}
-    {Исследователь}{Санкт-Петербург, Россия}
-    \begin{resumeItemList}
-      \resumeItem{Моделирование динамики выражаемых и скрытых мнений в двухслойных сетях.}
-    \end{resumeItemList}
-\end{resumeSubHeadingList}
-
-\section{Индустриальные проекты}
-\begin{resumeSubHeadingList}
-  \resumeProjectHeading{
-    \textbf{Управление данными и отбор признаков} $|$ \emph{Huawei, руководитель проекта}}{2025}
-  \begin{resumeItemList}
-    \resumeItem{Отобраны 60 млн репрезентативных записей из 1,8 млрд записей беспроводных сетей. Выборка с учётом разнообразия и обнаружение аномалий повысили точность модели на 22\%.}
-    \resumeItem{Удаление 20\% избыточных признаков оригинальными алгоритмами оценки важности ускорило обучение на 10\%.}
-  \end{resumeItemList}
-  \resumeProjectHeading{
-    \textbf{Колоночное хранение и сжатие данных} $|$ \emph{Huawei}}{2021--2024}
-  \begin{resumeItemList}
-    \resumeItem{Разработано колоночное сжатие данных базовых станций LTE/NR без потерь и снижения производительности (2023--2024).}
-    \resumeItem{Объём хранения данных пакетов/маршрутизаторов сокращён на 85\% благодаря сжатию без потерь (2023).}
-    \resumeItem{Достигнута степень сжатия 96\% для данных беспроводных сетей с помощью сжатия с потерями (2021--2022).}
-  \end{resumeItemList}
-  \resumeProjectHeading{
-    \textbf{Распределённое хранение и оптимизация запросов} $|$ \emph{Huawei}}{2021--2023}
-  \begin{resumeItemList}
-    \resumeItem{Обеспечено бесшовное расширение HOFS с помощью HRW-хеширования с минимальным перемещением данных и сохранением доступа после потери хеш-кольца (2023).}
-    \resumeItem{Запросы SparkSQL ускорены на 50\% благодаря проталкиванию предикатов и оптимизации структур данных (2021).}
-  \end{resumeItemList}
-\end{resumeSubHeadingList}
-
-\section{Патенты / Свидетельства о регистрации}
-\begin{resumeSubHeadingList}
-  \resumeSubheading
-    {Программа для морфологического анализа и изучения русского языка (RusLearn)}{2025}
-    {Свидетельство о государственной регистрации программы для ЭВМ (Россия)}{{\link{https://new.fips.ru/registers-doc-view/fips_servlet?DB=EVM&DocNumber=2025696456&TypeFile=html}{№ 2025696456}}}
-  \resumeSubheading
-    {Программа для моделирования динамики распространения бинарных мнений в двухслойных сетях}{2023}
-    {Свидетельство о государственной регистрации программы для ЭВМ (Россия)}{{\link{https://new.fips.ru/registers-doc-view/fips_servlet?DB=EVM&DocNumber=2023661532&TypeFile=html}{№ 2023661532}}}
-  \resumeSubheading
-    {Система классификации онлайн-новостей на основе свёрточной нейронной сети}{2018}
-    {Свидетельство о регистрации программного обеспечения (Китай)}{№ 2831192}
-\end{resumeSubHeadingList}
-\endgroup
-
-\begingroup
-\titlespacing*{\section}{0pt}{11pt}{2.3ex}
-\section{Проекты с открытым исходным кодом}
-\begin{resumeSubHeadingList}
-
-  \resumeProjectHeading{
-    \link{https://github.com/vectorsss/LoopGT}{\textbf{LoopGT}} $|$
-    \emph{Python $\cdot$ Lean $\cdot$ теория игр}}{
-          \small\link{https://loopgt.zhaochi.net}{Сайт проекта} $|$
-          \link{https://arxiv.org/abs/2612.20956}{arXiv}}
-  \begin{resumeItemList}
-    \resumeItem{ИИ-агенты формализуют модели игр, выдвигают гипотезы и строят доказательства, которые проверяет Lean.}
-  \end{resumeItemList}
-  \resumeProjectHeading{
-    \link{https://github.com/vectorsss/shapG}{\textbf{ShapG}} $|$
-    \emph{Python $\cdot$ алгоритм важности признаков $\cdot$ меры
-          центральности}}{}
-  \begin{resumeItemList}
-    \resumeItem{Python-пакет для оценки важности признаков и центральности
-                вершин графа на основе значений Шепли.}
-  \end{resumeItemList}
-  \resumeProjectHeading{
-    \link{https://github.com/protium-data/protium}{\textbf{Protium}} $|$
-    \emph{Rust $\cdot$ колоночное хранение $\cdot$ DataFusion $\cdot$
-          DuckDB}}{\small\protiumsite{Сайт проекта}}
-  \begin{resumeItemList}
-    \resumeItem{Колоночный формат с поддержкой SQL. В \link{https://github.com/protium-data/protium\#readme}{тестах на 11 таблицах DoNext} файлы на \textbf{33--83\%} меньше, чем в Parquet.}
-  \end{resumeItemList}
-\end{resumeSubHeadingList}
-
-\section{Навыки}
-\begin{itemize}[leftmargin=0.15in, label={}]
-  \small{\item{
-        \textbf{Языки программирования}{: Python $\cdot$ C/C++ $\cdot$ Go $\cdot$ Rust $\cdot$ MATLAB/Octave $\cdot$ Julia $\cdot$ R $\cdot$ SQL $\cdot$ \LaTeX} \\
-        \textbf{Библиотеки МО}{: TensorFlow $\cdot$  PyTorch $\cdot$ Keras $\cdot$  scikit-learn} \\
-        \textbf{Инструменты разработки}{: Git $\cdot$ Docker $\cdot$  Google Cloud Platform $\cdot$ Claude Code $\cdot$ OpenAI Codex} \\
-        \textbf{Языки}{: китайский (родной), английский (свободное владение), русский (свободное владение)}
-        }}
-\end{itemize}
 
 \section{Научные интересы}
 \begin{itemize}[leftmargin=0.15in, label={}]
@@ -170,88 +73,130 @@
         \textbf{NLP и МО}\interestsep LLM, оркестрация агентов, поиск галлюцинаций, обучение с подкреплением, распределённая оптимизация
 \end{itemize}
 
-\section{Преподавание}
+\section{Проекты с открытым исходным кодом}
 \begin{resumeSubHeadingList}
-  \setlength{\itemsep}{1pt}
-  \resumeSubheading{Optimization, Forecasting and Artificial Intelligence in
-                    Industry}{Санкт-Петербург, Россия}{Преподаватель}{2026}
-  \resumeSubheading{Deep Learning}{Санкт-Петербург,
-                    Россия}{Преподаватель}{2026}
-  \resumeSubheading{Machine Learning}{Санкт-Петербург,
-                    Россия}{Преподаватель}{2026}
-  \resumeSubheading{Statistical Decisions and Econometrics}{Санкт-Петербург,
-                    Россия}{Преподаватель}{2026}
-  \resumeSubheading{Advanced Economics}{Санкт-Петербург,
-                    Россия}{Преподаватель}{2025, 2026}
-  \resumeSubheading{Applied Statistics in R}{Санкт-Петербург, Россия}{Ассистент
-                    преподавателя}{2024}
-  \resumeSubheading{Statistical Decisions and Econometrics}{Санкт-Петербург,
-                    Россия}{Ассистент преподавателя}{2022}
+  \small
+  \item \link{https://github.com/vectorsss/LoopGT}{\textbf{LoopGT}}\interestsep ИИ-агенты выдвигают гипотезы в теории игр и строят доказательства для проверки в Lean.
+        \hfill\link{https://loopgt.zhaochi.net}{Сайт проекта}\interestsep \link{https://arxiv.org/abs/2612.20956}{arXiv}
+  \item \link{https://github.com/vectorsss/shapG}{\textbf{ShapG}}\interestsep Пакет Python для оценки важности признаков и центральности вершин на основе значений Шепли.\hfill\link{https://doi.org/10.1016/j.engappai.2025.110409}{Статья}
+  \item \link{https://github.com/protium-data/protium}{\textbf{Protium}}\interestsep Колоночный формат на Rust. На \link{https://github.com/protium-data/protium\#readme}{11 таблицах DoNext} файлы на \textbf{33--83\%} меньше, чем в Parquet.
+        \hfill\protiumsite{Сайт проекта}
 \end{resumeSubHeadingList}
+
+\section{Избранные публикации}
+\begin{cvpapers}[series=publications]
+  \featuredPapers
+\end{cvpapers}
+
+\section{Избранные награды}
+\begin{selectedAwards}
+  \award{Первое место в мире (команда)}{AI Journey, трек Guardian of Truth, Сбер}
+  {\aijnews{Новости СПбГУ}\interestsep нояб. 2026}
+  \award{Третья премия}{II Международный конкурс Huawei IMC Challenge, задача B}
+  {\imcfirst{Раунд 1}\interestsep \imcsecond{Раунд 2}\interestsep авг. 2026}
+  \award{Outstanding Contributor}{Лаборатория ADN AI, Исследовательский центр им. П. Л. Чебышёва, Huawei}{дек. 2025}
+  \award{Лучшая статья}{Первое место в конкурсе AI4OPT на осенней школе ASCOMP}
+  {\aioptnews{Новости факультета}\interestsep окт. 2025}
+\end{selectedAwards}
+
+\newpage
+
+\section{Избранные публикации (продолжение)}
+\begin{cvpapers}[resume=publications]
+  \otherPapers
+\end{cvpapers}
+
+\section{Препринты}
+\begin{cvpapers}[resume=publications]
+  \preprints
+\end{cvpapers}
+
+\section{Научно-исследовательские проекты}
+\begin{resumeSubHeadingList}
+  \resumeSubheading
+    {Грант Российского научного фонда \link{https://rscf.ru/project/26-71-10019/}{№ 26-71-10019}}{2026--2027}
+    {Старший научный сотрудник}{Санкт-Петербург, Россия}
+    \begin{resumeItemList}
+      \item Гибридные вычислительные методы и нейросетевые суррогаты для решения задач теории пластичности при высокоскоростном воздействии (этап 1).
+    \end{resumeItemList}
+  \resumeSubheading
+    {Грант Российского научного фонда \link{https://rscf.ru/en/project/22-21-00346/}{№ 22-21-00346}}{2023}
+    {Исследователь}{Санкт-Петербург, Россия}
+    \begin{resumeItemList}
+      \item Моделирование динамики выражаемых и скрытых мнений в двухслойных сетях.
+    \end{resumeItemList}
+\end{resumeSubHeadingList}
+
+\section{Индустриальные проекты}
+\begin{resumeSubHeadingList}
+  \resumeProjectHeading{
+    \textbf{Управление данными и отбор признаков} $|$ \emph{Huawei, руководитель проекта}}{2025}
+  \begin{resumeItemList}
+    \item Из 1,8 млрд записей беспроводных сетей отобраны 60 млн репрезентативных записей с учётом разнообразия данных.
+    \item Сочетание выборки и обнаружения аномалий повысило точность модели на 22\%.
+    \item Собственные алгоритмы оценки важности признаков позволили удалить 20\% избыточных признаков и ускорить обучение на 10\%.
+  \end{resumeItemList}
+  \resumeProjectHeading{
+    \textbf{Колоночное хранение и сжатие данных} $|$ \emph{Huawei}}{2021--2024}
+  \begin{resumeItemList}
+    \item Разработано колоночное сжатие данных базовых станций LTE/NR без потерь и снижения производительности (2023--2024).
+    \item Сжатие без потерь сократило объём хранения данных пакетов и маршрутизаторов на 85\% (2023).
+    \item Достигнута степень сжатия 96\% для данных беспроводных сетей с помощью сжатия с потерями (2021--2022).
+  \end{resumeItemList}
+  \resumeProjectHeading{
+    \textbf{Распределённое хранение и оптимизация запросов} $|$ \emph{Huawei}}{2021--2023}
+  \begin{resumeItemList}
+    \item HRW-хеширование позволило расширить HOFS без перерывов в работе с
+          минимальным перемещением данных (2023).
+    \item Сохранён доступ к данным HOFS даже после потери хеш-кольца (2023).
+    \item Запросы Spark SQL ускорены на 50\% благодаря проталкиванию предикатов и оптимизации структур данных (2021).
+  \end{resumeItemList}
+\end{resumeSubHeadingList}
+
+\newpage
+
+\section{Преподавание\texorpdfstring{\hfill\normalfont\small\itshape Санкт-Петербург, Россия}{}}
+\begin{cvrows}{llr}
+  \course{Optimization, Forecasting and Artificial Intelligence in Industry}{Преподаватель}{2026} \\
+  \course{Deep Learning}{Преподаватель}{2026} \\
+  \course{Machine Learning}{Преподаватель}{2026} \\
+  \course{Statistical Decisions and Econometrics}{Преподаватель}{2026} \\
+  \course{Advanced Economics}{Преподаватель}{2025, 2026} \\
+  \course{Applied Statistics in R}{Ассистент преподавателя}{2024} \\
+  \course{Statistical Decisions and Econometrics}{Ассистент преподавателя}{2022}
+\end{cvrows}
+
 \section{Научно-экспертная деятельность}
 \begin{resumeSubHeadingList}\item\small
         \reviewvenues{Рецензент журналов}{Рецензент конференции}
 \end{resumeSubHeadingList}
-\section{Избранные публикации}
-\endgroup
-\begin{enumerate}[itemsep=2pt,parsep=0pt]
-  \fontsize{10}{10.5}\selectfont\interlinepenalty=10000
-  \featuredPapers\otherPapers\preprints
-\end{enumerate}
-\titlespacing*{\section}{0pt}{11pt}{2.3ex}
 
-\section{Конференции}
-\begin{resumeSubHeadingList}
-  \setlength{\itemsep}{1pt}
-  \resumeSubheading{International Conference On Computational Optimization
-                    (ICOMP 2026)}{Casablanca, Morocco}{Poster
-                    Presentation}{Nov. 3 - 6, 2026}
-  \resumeSubheading{\nth{21} International Symposium on Dynamic Games and Applications (ISDG 2026)}{Istanbul, Turkey}{Oral Presentation}{July. 20 - 23, 2026}
-  \resumeSubheading{Mathematical Optimization Theory and Operations Research
-                    (MOTOR 2026)}{Irkutsk, Russia}{Oral Presentation}{July. 06
-                    - 10, 2026}
-  \resumeSubheading{International Conference On Computational Optimization
-                    (ICOMP 2025)}{Abu Dhabi, UAE}{Poster Presentation}{Oct. 17
-                    - 19, 2025}
-  \resumeSubheading{Mathematical Optimization Theory and Operations Research
-                    (MOTOR 2025)}{Novosibirsk, Russia}{Oral Presentation}{July.
-                    07 - 11, 2025}
-  \resumeSubheading{Game Theory and Management (GTM 2025)}{Saint Petersburg,
-                    Russia}{Oral Presentation}{July. 2 - 4, 2025}
-  \resumeSubheading{\nth{14} International Society of Dynamic Games (ISDG) Workshop}{Yerevan, Armenia}{Oral Presentation}{June. 11 - 13, 2025}
-  \resumeSubheading{International Conference On Computational Optimization
-                    (ICOMP 2024)}{Innopolis, Russia}{Visitor}{Oct. 10 - 12,
-                    2024}
-  \resumeSubheading{Mathematical Optimization Theory and Operations Research
-                    (MOTOR 2024)}{Omsk, Russia}{Oral Presentation}{June. 30 -
-                    July. 06, 2024}
-  \resumeSubheading{Game Theory and Management (GTM 2024)}{Saint Petersburg,
-                    Russia}{Oral Presentation}{June. 26 - 28, 2024}
-  \resumeSubheading{Dynamics of Complex Networks and their Applications (DCNA
-                    2023)}{Kaliningrad, Russia}{Poster Presentation}{Sep. 18 -
-                    20, 2023}
-  \resumeSubheading{Game Theory and Management (GTM 2023)}{Saint Petersburg,
-                    Russia}{Oral Presentation}{June. 28 - 30, 2023}
-    % \resumeSubheading{Control Processes and Stability 2022}{Saint Petersburg,
-    % Russia}{Oral Presentation}{Apr. 4 - 8, 2022} \resumeSubheading{Control
-    % Processes and Stability 2021}{Saint Petersburg, Russia}{Oral
-    % Presentation}{Apr. 5 - 9, 2021} \resumeSubheading{The Computing Conference
-    % 2017}{Hangzhou, China}{Visitor}{Oct. 11 - 14, 2017}
-    % \resumeSubheading{Yiban Developer Conference 2017}{Shanghai,
-    % China}{Developer}{Aug. 2017} \resumeSubheading{Language \& Intelligence
-    % Summit 2017}{Beijing, China}{Visitor}{July 23, 2017}
-\end{resumeSubHeadingList}
+\section{Конференции и доклады}
+\begin{cvrows}{lllr}
+  \conference{ICOMP}{International Conference on Computational Optimization}{Poster}{Casablanca, Morocco}{3--6 Nov 2026} \\
+  \conference{ISDG}{21st Intl. Symposium on Dynamic Games and Applications}{Oral}{Istanbul, Turkey}{20--23 Jul 2026} \\
+  \conference{MOTOR}{Mathematical Optimization Theory and Operations Research}{Oral}{Irkutsk, Russia}{6--10 Jul 2026} \\
+  \conference{ICOMP}{International Conference on Computational Optimization}{Poster}{Abu Dhabi, UAE}{17--19 Oct 2025} \\
+  \conference{MOTOR}{Mathematical Optimization Theory and Operations Research}{Oral}{Novosibirsk, Russia}{7--11 Jul 2025} \\
+  \conference{GTM}{Game Theory and Management}{Oral}{St. Petersburg, Russia}{2--4 Jul 2025} \\
+  \conference{ISDG}{14th International Society of Dynamic Games Workshop}{Oral}{Yerevan, Armenia}{11--13 Jun 2025} \\
+  \conference{ICOMP}{International Conference on Computational Optimization}{Attendee}{Innopolis, Russia}{10--12 Oct 2024} \\
+  \conference{MOTOR}{Mathematical Optimization Theory and Operations Research}{Oral}{Omsk, Russia}{30 Jun--6 Jul 2024} \\
+  \conference{GTM}{Game Theory and Management}{Oral}{St. Petersburg, Russia}{26--28 Jun 2024} \\
+  \conference{DCNA}{Dynamics of Complex Networks and their Applications}{Poster}{Kaliningrad, Russia}{18--20 Sep 2023} \\
+  \conference{GTM}{Game Theory and Management}{Oral}{St. Petersburg, Russia}{28--30 Jun 2023}
+\end{cvrows}
+% \resumeSubheading{Control Processes and Stability 2022}{Saint Petersburg,
+% Russia}{Oral Presentation}{Apr. 4 - 8, 2022} \resumeSubheading{Control
+% Processes and Stability 2021}{Saint Petersburg, Russia}{Oral
+% Presentation}{Apr. 5 - 9, 2021} \resumeSubheading{The Computing Conference
+% 2017}{Hangzhou, China}{Visitor}{Oct. 11 - 14, 2017} \resumeSubheading{Yiban
+% Developer Conference 2017}{Shanghai, China}{Developer}{Aug. 2017}
+% \resumeSubheading{Language \& Intelligence Summit 2017}{Beijing,
+% China}{Visitor}{July 23, 2017}
 
-\section{Награды и достижения}
-\setlength{\tabcolsep}{6.0pt}
-\renewcommand{\arraystretch}{1.06}
-\fontsize{8.5}{11}\selectfont
+\section{Другие награды и достижения}
 \awardsTable{
-  \awardsTableRow{\aijnews{AI Journey (Guardian of Truth)}}{1st (team)}{Global}{Sber}{Nov. 2026} \\
-  \awardsTableRow{2nd IMC Challenge (Problem B)}{3rd Prize}{Global}{Huawei\enspace \imcfirst{Round 1} $|$ \imcsecond{Round 2}}{Aug. 2026} \\
-  \awardsTableRow{Outstanding contributor}{-}{Huawei Inc.}{Huawei Chebyshev
-                  Research Center ADN AI Lab}{Dec. 2025} \\
-  \awardsTableRow{\aioptnews{AI4OPT Best Paper Award}}{1st}{ASCOMP}{ASCOMP Autumn School}{Oct. 2025} \\
   \awardsTableRow{General Development Star}{-}{Huawei Inc.}{General development
                   department}{Oct. 2024} \\
   \awardsTableRow{General Development Star}{-}{Huawei Inc.}{General development
@@ -276,5 +221,28 @@
                   Society for Industrial and Applied Mathematics}{Dec. 2017} \\
   \awardsTableRow{Mathematics Competition}{\nth{3}}{Shaanxi}{Chinese
                   Mathematical Society}{Nov. 2016} \\ \hline }
+
+\section{Свидетельства о регистрации программ}
+\begin{resumeSubHeadingList}
+  \resumeSubheading
+    {Программа для морфологического анализа и изучения русского языка (RusLearn)}{2025}
+    {Свидетельство о государственной регистрации программы для ЭВМ (Россия)}{{\link{https://new.fips.ru/registers-doc-view/fips_servlet?DB=EVM&DocNumber=2025696456&TypeFile=html}{№ 2025696456}}}
+  \resumeSubheading
+    {Программа для моделирования динамики распространения бинарных мнений в двухслойных сетях}{2023}
+    {Свидетельство о государственной регистрации программы для ЭВМ (Россия)}{{\link{https://new.fips.ru/registers-doc-view/fips_servlet?DB=EVM&DocNumber=2023661532&TypeFile=html}{№ 2023661532}}}
+  \resumeSubheading
+    {Система классификации онлайн-новостей на основе свёрточной нейронной сети}{2018}
+    {Свидетельство о регистрации программного обеспечения (Китай)}{№ 2831192}
+\end{resumeSubHeadingList}
+
+\section{Навыки и языки}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+        \textbf{Языки программирования}{: Python $\cdot$ C/C++ $\cdot$ Go $\cdot$ Rust $\cdot$ MATLAB/Octave $\cdot$ Julia $\cdot$ R $\cdot$ SQL $\cdot$ \LaTeX} \\
+        \textbf{Библиотеки МО}{: TensorFlow $\cdot$  PyTorch $\cdot$ Keras $\cdot$  scikit-learn} \\
+        \textbf{Инструменты разработки}{: Git $\cdot$ Docker $\cdot$  Google Cloud Platform $\cdot$ Claude Code $\cdot$ OpenAI Codex} \\
+        \textbf{Языки}{: китайский (родной), английский (свободное владение)}
+        }}
+\end{itemize}
 
 \end{document}

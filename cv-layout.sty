@@ -54,58 +54,67 @@
 \raggedright
 \setlength{\tabcolsep}{0in}
 
-% Sections formatting
-\titleformat{\section}{
-  \vspace{-4pt}\color{heading}\scshape\raggedright\large
-}{}{0em}{}[\color{divider}\titlerule \vspace{-5pt}]
+% Shared vertical spacing, independent of language and page number.
+\newcommand{\cvSectionGap}{12pt}
+\newcommand{\cvEntryGap}{5pt}
+\newcommand{\cvBulletGap}{4pt}
+\newcommand{\cvPaperGap}{4pt}
+\newcommand{\cvAwardGap}{4pt}
+
+% Account for the title's own leading when spacing the visible heading.
+\titleformat{\section}{\vspace{-.6\baselineskip}\color{heading}\scshape\raggedright\large}
+{}{0em}{}[\color{divider}\titlerule]
+\titlespacing*{\section}{0pt}{\cvSectionGap}{4pt}
+\setlist[itemize,1]{itemsep=\cvEntryGap,parsep=0pt,topsep=0pt,partopsep=0pt}
+\setlist[itemize,2]{itemsep=\cvBulletGap,parsep=0pt,topsep=\cvBulletGap,partopsep=0pt}
 
 % Ensure that generate pdf is machine readable/ATS parsable \pdfgentounicode=1
 
 %------------------------- Custom commands
 \newcommand{\link}[2]{\href{#1}{\color{links}\underline{#2}}}
 
-\newcommand{\resumeItem}[1]{
-  \item\small{
-    {#1 \vspace{-2pt}}
-  }
-}
-
 \newcommand{\resumeSubheading}[4]{
-  \vspace{-2pt}\item
-  \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
-    \textbf{#1} & #2 \\
-    \textit{\small#3} & \textit{\small #4} \\
-  \end{tabular*}\vspace{-7pt}
-}
-
+  \item \small{\normalsize\textbf{#1}\hfill #2}
+  \resumeSubSubheading{#3}{#4}}
 \newcommand{\resumeSubSubheading}[2]{
-  \item
-  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-    \textit{\small#1} & \textit{\small #2} \\
-  \end{tabular*}\vspace{-7pt}
-}
+  \\*{\itshape #1\hfill #2}}
 
 \newcommand{\resumeProjectHeading}[2]{
-  \item
-  \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-    \small#1 & #2 \\
-  \end{tabular*}\vspace{-7pt}
-}
-
-\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+  \item {\small\ignorespaces#1}\hfill #2}
 
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
 
-\newenvironment{resumeSubHeadingList}{\begin{itemize}[leftmargin=0.15in, label={}]}{\end{itemize}}
-\newenvironment{resumeItemList}{\begin{itemize}[itemsep=1pt]}{\end{itemize}}
-\newenvironment{resumeItemSubList}{\begin{itemize}\setlength\itemsep{0.4em}}{\end{itemize}\vspace{-5pt}}
+\newenvironment{resumeSubHeadingList}{
+  \begin{itemize}[leftmargin=0.15in,rightmargin=0.075in,label={}]
+    }{\end{itemize}}
+\newenvironment{resumeItemList}{\begin{itemize}\small}{\end{itemize}}
 
-\newcommand{\awardsHeader}{\emph{Name} & \emph{Placing} & \emph{Scope} & \emph{Awarder} & \emph{Year}} \newcommand{\awardsTable}[1]{
+\newenvironment{cvrows}[1]{
+  \small
+  \renewcommand{\arraystretch}{1.15}
+  \par\noindent\hspace*{0.15in}\begin{tabular*}{0.97\textwidth}{@{\extracolsep{\fill}}#1@{}}
+    }{\end{tabular*}\par}
+\newcommand{\course}[3]{\textbf{#1} & \textit{#2} & #3}
+\newcommand{\conference}[5]{\textbf{#1}\enspace #2 & \textit{#3} & #4 & #5}
+
+\newenvironment{selectedAwards}{
+  \begin{itemize}[label={},leftmargin=0.15in,rightmargin=0.075in,itemsep=\cvAwardGap]
+    }{\end{itemize}}
+\newcommand{\award}[3]{\item \textbf{#1}\interestsep #2\hfill\mbox{\small #3}}
+
+\newcommand{\awardsHeader}{\emph{Name} & \emph{Placing} & \emph{Scope} & \emph{Awarder} & \emph{Year}}
+
+\newcommand{\awardsTable}[1]{
+  \begingroup
+  \setlength{\tabcolsep}{6pt}
+  % The table uses a baseline distance instead of itemsep.
+  \fontsize{8.5}{\dimexpr8.5pt+\cvAwardGap\relax}\selectfont
   \begin{tabularx}{\textwidth}{l @{\extracolsep{\fill}} *{4}{l}}
     \awardsHeader \\
     \midrule\midrule
     #1
-  \end{tabularx}
+  \end{tabularx}\par
+  \endgroup
 }
 \newcommand{\awardsTableRow}[5]{#1 & #2 & #3 & #4 & #5}
 
@@ -125,11 +134,17 @@
 
 \newenvironment{cvprofile}{\par\leftskip=0pt\rightskip=0pt\parfillskip=0pt plus 1fil\hyphenpenalty=500\exhyphenpenalty=500\emergencystretch=1em\noindent\ignorespaces}{\par}
 \newcommand{\interestsep}{\hspace{.55em}\textcolor{interestline}{\textbar}\hspace{.55em}}
+% The same numbered list continues on the second page.
+\newenvironment{cvpapers}[1][]{
+  \begin{enumerate}[itemsep=\cvPaperGap,parsep=0pt,topsep=0pt,partopsep=0pt,#1]
+    \fontsize{10}{11}\selectfont\interlinepenalty=10000
+    }{\end{enumerate}}
+
 \newcommand{\publicationitem}[1]{\item #1}
 
 \newcommand{\cvheader}[1]{
-  \begin{center}
-    \textbf{\huge \color{heading}#1} \\ \vspace{1pt}
-    \small \email{vector.zhaochi@gmail.com} $|$ \homepage[zhaochi.net]{https://zhaochi.net} $|$ \href{https://scholar.google.com/citations?user=qfjYHB0AAAAJ}{\faGraduationCap} $|$ \linkedin{https://www.linkedin.com/in/dandanv5} $|$ \github{https://github.com/vectorsss} $|$
-    \researchgate{https://www.researchgate.net/profile/Chi-Zhao-4} $|$ \orcid{https://orcid.org/0000-0002-1166-7578}
-  \end{center}}
+  \begingroup\centering
+  \textbf{\huge \color{heading}#1} \\ \vspace{1pt}
+  \small \email{vector.zhaochi@gmail.com} $|$ \homepage[zhaochi.net]{https://zhaochi.net} $|$ \href{https://scholar.google.com/citations?user=qfjYHB0AAAAJ}{\faGraduationCap} $|$ \linkedin{https://www.linkedin.com/in/dandanv5} $|$ \github{https://github.com/vectorsss} $|$
+  \researchgate{https://www.researchgate.net/profile/Chi-Zhao-4} $|$ \orcid{https://orcid.org/0000-0002-1166-7578}
+  \par\endgroup}

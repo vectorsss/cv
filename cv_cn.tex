@@ -12,7 +12,7 @@
 
 \fancyfoot[L]{
   \small \LaTeX\ 源码: \link{https://github.com/vectorsss/cv}{github.com/vectorsss/cv} $|$
-  网页版: \link{https://cv.zhaochi.ru/cn}{cv.zhaochi.ru/cn}
+  网页版: \link{https://cv.zhaochi.net/cn}{cv.zhaochi.net/cn}
 }
 \fancyfoot[R]{\footnotesize\itshape 编译日期：\today{}}
 
@@ -20,12 +20,28 @@
 \cvheader{赵驰}
 
 \section{研究简介}
-\begin{itemize}[leftmargin=0.15in, rightmargin=0.1in, label={}, topsep=3pt]
+\begin{itemize}[leftmargin=0.15in, rightmargin=0.1in, label={}]
   \item\small\begin{cvprofile}我从事应用数学研究，主要方向是博弈论、可解释人工智能、观点动力学和 AI for Science。
           我开发用于数学发现的\href{https://loopgt.zhaochi.net}{开源 AI 智能体}，并用神经算子反演固体力学中的材料参数。
           我有四年工业研发经验，主要从事数据压缩、深度学习和软件性能优化。
         \end{cvprofile}
 \end{itemize}
+
+\section{工作经历}
+\begin{resumeSubHeadingList}
+  \resumeSubheading
+    {圣彼得堡国立大学}{俄罗斯，圣彼得堡}
+    {高级研究员，莫罗佐夫弹性理论教研室}{2026.10 -- 至今}
+    \resumeSubSubheading
+    {助理教授，控制系统人工智能教研室}{2025.12 -- 至今}
+  \resumeSubheading
+    {华为公司}{2021.09 -- 2025.12}
+    {研发工程师}{俄罗斯，圣彼得堡}
+  \resumeSubheading
+    {江苏金智教育股份有限公司}{2016.09 -- 2019.05}
+    {软件工程师}{中国，延安}
+
+\end{resumeSubHeadingList}
 
 \section{教育经历}
 \begin{resumeSubHeadingList}
@@ -37,7 +53,7 @@
 
   \resumeSubheading
     {圣彼得堡国立大学}{2019.09 -- 2021.06}
-    {应用数学与信息学硕士（GPA：4.9/5.0）}{俄罗斯，圣彼得堡}
+    {应用数学与信息学硕士（荣誉毕业，GPA：4.9/5.0）}{俄罗斯，圣彼得堡}
 
   \resumeSubheading
     {北京理工大学}{2017.07.03 -- 2017.07.28}
@@ -48,35 +64,67 @@
     {计算机科学学士}{中国，延安}
 \end{resumeSubHeadingList}
 
-\section{工作经历}
-\begin{resumeSubHeadingList}
-  \vspace{-2pt}\item
-        \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
-          \textbf{圣彼得堡国立大学} & 俄罗斯，圣彼得堡 \\
-          \textit{\small 高级研究员，莫罗佐夫弹性理论教研室} & \textit{\small 2026.10 -- 至今} \\
-          \textit{\small 助理教授，控制系统人工智能教研室} & \textit{\small 2025.12 -- 至今} \\
-        \end{tabular*}\vspace{-7pt}
-  \resumeSubheading
-    {华为公司}{2021.09 -- 2025.12}
-    {研发工程师}{俄罗斯，圣彼得堡}
-  \resumeSubheading
-    {江苏金智教育股份有限公司}{2016.09 -- 2019.05}
-    {软件工程师}{中国，延安}
+\section{研究兴趣}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \item\small
+        \textbf{博弈论与可解释人工智能}\interestsep 合作博弈、Shapley 值、特征归因 \\
+        \textbf{观点动力学}\interestsep 图算法、共识形成、观点极化、社会网络干预 \\
+        \textbf{AI for Science}\interestsep 自动化科学发现、形式化验证、算子学习 \\
+        \textbf{数据压缩}\interestsep 列式存储、自适应编码、时间序列压缩 \\
+        \textbf{自然语言处理与机器学习}\interestsep 大语言模型、智能体编排、幻觉检测、强化学习、分布式优化
+\end{itemize}
 
+\section{开源项目}
+\begin{resumeSubHeadingList}
+  \small
+  \item \link{https://github.com/vectorsss/LoopGT}{\textbf{LoopGT}}\interestsep AI 智能体提出博弈论猜想并生成证明，由 Lean 验证。
+        \hfill\link{https://loopgt.zhaochi.net}{项目主页}\interestsep \link{https://arxiv.org/abs/2612.20956}{arXiv}
+  \item \link{https://github.com/vectorsss/shapG}{\textbf{ShapG}}\interestsep 基于 Shapley 值计算特征重要性和图中节点中心性的 Python 包。\hfill\link{https://doi.org/10.1016/j.engappai.2025.110409}{论文}
+  \item \link{https://github.com/protium-data/protium}{\textbf{Protium}}\interestsep 用 Rust 实现的列式存储格式。在 \link{https://github.com/protium-data/protium\#readme}{DoNext 的 11 张表}上，文件比 Parquet 小 \textbf{33\%--83\%}。
+        \hfill\protiumsite{项目主页}
 \end{resumeSubHeadingList}
+
+\section{精选论文}
+\begin{cvpapers}[series=publications]
+  \featuredPapers
+\end{cvpapers}
+
+\section{主要荣誉与奖项}
+\begin{selectedAwards}
+  \award{全球第一名（团队）}{Sber AI Journey 大赛 Guardian of Truth 赛道}
+  {\aijnews{校方报道}\interestsep 2026年11月}
+  \award{全球三等奖}{华为第二届 IMC 挑战赛 B 题}
+  {\imcfirst{第一轮}\interestsep \imcsecond{第二轮}\interestsep 2026年08月}
+  \award{杰出贡献者}{华为切比雪夫研究中心 ADN AI 实验室}{2025年12月}
+  \award{最佳论文奖}{ASCOMP 秋季学校 AI4OPT 竞赛第一名}
+  {\aioptnews{学院报道}\interestsep 2025年10月}
+\end{selectedAwards}
+
+\newpage
+
+\section{精选论文（续）}
+\begin{cvpapers}[resume=publications]
+  \otherPapers
+\end{cvpapers}
+
+\section{预印本}
+\begin{cvpapers}[resume=publications]
+  \preprints
+\end{cvpapers}
+
 \section{科研项目}
 \begin{resumeSubHeadingList}
   \resumeSubheading
     {俄罗斯科学基金会资助项目 \link{https://rscf.ru/project/26-71-10019/}{编号：26-71-10019}}{2026--2027}
     {高级研究员}{俄罗斯，圣彼得堡}
     \begin{resumeItemList}
-      \resumeItem{高速冲击下塑性理论问题的混合计算方法与神经网络代理模型（第一阶段）。}
+      \item 高速冲击下塑性理论问题的混合计算方法与神经网络代理模型（第一阶段）。
     \end{resumeItemList}
   \resumeSubheading
     {俄罗斯科学基金会资助项目 \link{https://rscf.ru/en/project/22-21-00346/}{编号：22-21-00346}}{2023年}
     {研究员}{俄罗斯，圣彼得堡}
     \begin{resumeItemList}
-      \resumeItem{开展双层意见动力学模型仿真，研究公开意见与私密意见。}
+      \item 开展双层意见动力学模型仿真，研究公开意见与私密意见。
     \end{resumeItemList}
 \end{resumeSubHeadingList}
 
@@ -85,25 +133,84 @@
   \resumeProjectHeading{
     \textbf{数据治理与特征选择} $|$ \emph{华为，项目负责人}}{2025年}
   \begin{resumeItemList}
-    \resumeItem{通过多样性采样从18亿条无线网络数据中筛选6000万条代表性样本；结合采样与异常检测，将模型精度提高22\%。}
-    \resumeItem{通过自研特征重要性算法去除20\%的冗余特征，使训练速度提升10\%。}
+    \item 采用多样性采样，从18亿条无线网络数据中筛选出6000万条代表性样本。
+    \item 将采样与异常检测相结合，使模型精度提高22\%。
+    \item 通过自研特征重要性算法去除20\%的冗余特征，使训练速度提升10\%。
   \end{resumeItemList}
   \resumeProjectHeading{
     \textbf{列式存储与数据压缩} $|$ \emph{华为}}{2021--2024年}
   \begin{resumeItemList}
-    \resumeItem{开发面向LTE/NR基站数据的列式无损压缩算法，保持原有性能（2023--2024年）。}
-    \resumeItem{通过无损压缩将数据包/路由数据的存储空间减少85\%（2023年）。}
-    \resumeItem{通过有损压缩实现无线数据96\%的压缩率（2021--2022年）。}
+    \item 开发面向LTE/NR基站数据的列式无损压缩算法，保持原有性能（2023--2024年）。
+    \item 通过无损压缩将数据包和路由数据的存储空间减少85\%（2023年）。
+    \item 通过有损压缩实现无线数据96\%的压缩率（2021--2022年）。
   \end{resumeItemList}
   \resumeProjectHeading{
     \textbf{分布式存储与查询优化} $|$ \emph{华为}}{2021--2023年}
   \begin{resumeItemList}
-    \resumeItem{使用HRW哈希实现HOFS无缝扩容，减少数据迁移，并在哈希环丢失后保持数据可访问（2023年）。}
-    \resumeItem{通过谓词下推与数据结构优化，将SparkSQL查询执行速度提升50\%（2021年）。}
+    \item 使用HRW哈希实现HOFS无缝扩容，减少扩容时的数据迁移量（2023年）。
+    \item 确保哈希环丢失后仍能访问HOFS中的数据（2023年）。
+    \item 通过谓词下推与数据结构优化，将Spark SQL查询执行速度提升50\%（2021年）。
   \end{resumeItemList}
 \end{resumeSubHeadingList}
 
-\section{专利/著作权证书}
+\newpage
+
+\section{教学经历\texorpdfstring{\hfill\normalfont\small\itshape 俄罗斯，圣彼得堡}{}}
+\begin{cvrows}{llr}
+  \course{优化、预测与工业人工智能}{讲师}{2026年} \\
+  \course{深度学习}{讲师}{2026年} \\
+  \course{机器学习}{讲师}{2026年} \\
+  \course{统计决策与计量经济学}{讲师}{2026年} \\
+  \course{高级经济学}{讲师}{2025、2026年} \\
+  \course{R语言应用统计}{助教}{2024年} \\
+  \course{统计决策与计量经济学}{助教}{2022年}
+\end{cvrows}
+
+\section{学术服务}
+\begin{resumeSubHeadingList}\item\small
+        \reviewvenues{期刊审稿}{会议审稿}
+\end{resumeSubHeadingList}
+
+\section{会议与学术报告}
+\begin{cvrows}{lllr}
+  \conference{ICOMP}{International Conference on Computational Optimization}{Poster}{Casablanca, Morocco}{3--6 Nov 2026} \\
+  \conference{ISDG}{21st Intl. Symposium on Dynamic Games and Applications}{Oral}{Istanbul, Turkey}{20--23 Jul 2026} \\
+  \conference{MOTOR}{Mathematical Optimization Theory and Operations Research}{Oral}{Irkutsk, Russia}{6--10 Jul 2026} \\
+  \conference{ICOMP}{International Conference on Computational Optimization}{Poster}{Abu Dhabi, UAE}{17--19 Oct 2025} \\
+  \conference{MOTOR}{Mathematical Optimization Theory and Operations Research}{Oral}{Novosibirsk, Russia}{7--11 Jul 2025} \\
+  \conference{GTM}{Game Theory and Management}{Oral}{St. Petersburg, Russia}{2--4 Jul 2025} \\
+  \conference{ISDG}{14th International Society of Dynamic Games Workshop}{Oral}{Yerevan, Armenia}{11--13 Jun 2025} \\
+  \conference{ICOMP}{International Conference on Computational Optimization}{Attendee}{Innopolis, Russia}{10--12 Oct 2024} \\
+  \conference{MOTOR}{Mathematical Optimization Theory and Operations Research}{Oral}{Omsk, Russia}{30 Jun--6 Jul 2024} \\
+  \conference{GTM}{Game Theory and Management}{Oral}{St. Petersburg, Russia}{26--28 Jun 2024} \\
+  \conference{DCNA}{Dynamics of Complex Networks and their Applications}{Poster}{Kaliningrad, Russia}{18--20 Sep 2023} \\
+  \conference{GTM}{Game Theory and Management}{Oral}{St. Petersburg, Russia}{28--30 Jun 2023}
+\end{cvrows}
+% \resumeSubheading{Control Processes and Stability 2022}{Saint Petersburg,
+% Russia}{Oral Presentation}{Apr. 4 - 8, 2022} \resumeSubheading{Control
+% Processes and Stability 2021}{Saint Petersburg, Russia}{Oral
+% Presentation}{Apr. 5 - 9, 2021} \resumeSubheading{The Computing Conference
+% 2017}{Hangzhou, China}{Visitor}{Oct. 11 - 14, 2017} \resumeSubheading{Yiban
+% Developer Conference 2017}{Shanghai, China}{Developer}{Aug. 2017}
+% \resumeSubheading{Language \& Intelligence Summit 2017}{Beijing,
+% China}{Visitor}{July 23, 2017}
+
+\section{其他荣誉与奖项}
+\awardsTable{
+  \awardsTableRow{公共开发之星}{-}{华为公司}{公共开发部}{2024年10月} \\
+  \awardsTableRow{公共开发之星}{-}{华为公司}{公共开发部}{2023年06月} \\
+  \awardsTableRow{公共开发之星}{-}{华为公司}{公共开发部}{2022年10月} \\
+  \awardsTableRow{总裁奖（团队）}{-}{华为公司}{MAE-M}{2021年12月} \\
+  \awardsTableRow{优秀毕业证书}{-}{学校}{圣彼得堡国立大学}{2021年06月} \\
+  \awardsTableRow{优秀毕业论文（设计）}{-}{学校}{延安大学}{2019年06月} \\
+  \awardsTableRow{优秀毕业生}{-}{学校}{延安大学}{2019年06月} \\
+  \awardsTableRow{优秀学生奖学金}{-}{学校}{延安大学}{2018年12月} \\
+  \awardsTableRow{中国软件杯大赛}{三等奖}{全国}{中国软件杯组委会}{2018年10月} \\
+  \awardsTableRow{计算机设计大赛}{三等奖}{西北赛区}{西北大学（中国）}{2018年05月} \\
+  \awardsTableRow{数学建模竞赛}{二等奖}{陕西省}{中国工业与应用数学学会}{2017年12月} \\
+  \awardsTableRow{数学竞赛}{三等奖}{陕西省}{中国数学会}{2016年11月} \\ \hline }
+
+\section{软件著作权}
 \begin{resumeSubHeadingList}
   \resumeSubheading
     {俄语形态分析与学习程序（RusLearn）}{2025年}
@@ -118,141 +225,14 @@
     {中国计算机软件著作权登记证书}{编号：2831192}
 \end{resumeSubHeadingList}
 
-\begingroup
-\titlespacing*{\section}{0pt}{11pt}{2.3ex}
-\section{开源项目}
-\begin{resumeSubHeadingList}
-
-  \resumeProjectHeading{
-    \link{https://github.com/vectorsss/LoopGT}{\textbf{LoopGT}} $|$
-    \emph{Python $\cdot$ Lean $\cdot$ 博弈论}}{
-          \small\link{https://loopgt.zhaochi.net}{项目主页} $|$
-          \link{https://arxiv.org/abs/2612.20956}{arXiv}}
-  \begin{resumeItemList}
-    \resumeItem{AI 智能体将博弈模型形式化，提出猜想并生成证明，再用 Lean 逐一核验。}
-  \end{resumeItemList}
-  \resumeProjectHeading{
-    \link{https://github.com/vectorsss/shapG}{\textbf{ShapG}} $|$
-    \emph{Python $\cdot$ 特征重要性算法 $\cdot$ 中心性度量}}{}
-  \begin{resumeItemList}
-    \resumeItem{基于 Shapley 值计算特征重要性和图中节点中心性的 Python 包。}
-  \end{resumeItemList}
-
-  \resumeProjectHeading{
-    \link{https://github.com/protium-data/protium}{\textbf{Protium}} $|$
-    \emph{Rust $\cdot$ 列式存储 $\cdot$ DataFusion $\cdot$
-          DuckDB}}{\small\protiumsite{项目主页}}
-  \begin{resumeItemList}
-    \resumeItem{支持 SQL 查询的列式文件格式。在 \link{https://github.com/protium-data/protium\#readme}{DoNext 的 11 张表上测试}，文件比 Parquet 小 \textbf{33\%--83\%}。}
-  \end{resumeItemList}
-\end{resumeSubHeadingList}
-
-\section{技能}
+\section{技能与语言}
 \begin{itemize}[leftmargin=0.15in, label={}]
   \small{\item{
         \textbf{编程语言}{：Python $\cdot$ C/C++ $\cdot$ Go $\cdot$ Rust $\cdot$ MATLAB/Octave $\cdot$ Julia $\cdot$ R $\cdot$ SQL $\cdot$ \LaTeX} \\
         \textbf{机器学习库}{：TensorFlow $\cdot$  PyTorch $\cdot$ Keras $\cdot$  scikit-learn} \\
         \textbf{开发工具}{：Git $\cdot$ Docker $\cdot$  谷歌云平台 $\cdot$ Claude Code $\cdot$ OpenAI Codex} \\
-        \textbf{语言能力}{：中文（母语）、英语（流利）、俄语（流利）}
+        \textbf{语言能力}{：中文（母语）、英语（流利）}
         }}
 \end{itemize}
-
-\section{研究兴趣}
-\begin{itemize}[leftmargin=0.15in, label={}]
-  \item\small
-        \textbf{博弈论与可解释人工智能}\interestsep 合作博弈、Shapley 值、特征归因 \\
-        \textbf{观点动力学}\interestsep 图算法、共识形成、观点极化、社会网络干预 \\
-        \textbf{AI for Science}\interestsep 自动化科学发现、形式化验证、算子学习 \\
-        \textbf{数据压缩}\interestsep 列式存储、自适应编码、时间序列压缩 \\
-        \textbf{自然语言处理与机器学习}\interestsep 大语言模型、智能体编排、幻觉检测、强化学习、分布式优化
-\end{itemize}
-
-\section{教学经历}
-\begin{resumeSubHeadingList}
-  \setlength{\itemsep}{1pt}
-  \resumeSubheading{优化、预测与工业人工智能}{俄罗斯，圣彼得堡}{讲师}{2026年}
-  \resumeSubheading{深度学习}{俄罗斯，圣彼得堡}{讲师}{2026年}
-  \resumeSubheading{机器学习}{俄罗斯，圣彼得堡}{讲师}{2026年}
-  \resumeSubheading{统计决策与计量经济学}{俄罗斯，圣彼得堡}{讲师}{2026年}
-  \resumeSubheading{高级经济学}{俄罗斯，圣彼得堡}{讲师}{2025、2026年}
-  \resumeSubheading{R语言应用统计}{俄罗斯，圣彼得堡}{助教}{2024年}
-  \resumeSubheading{统计决策与计量经济学}{俄罗斯，圣彼得堡}{助教}{2022年}
-\end{resumeSubHeadingList}
-
-\section{学术服务}
-\begin{resumeSubHeadingList}\item\small
-        \reviewvenues{期刊审稿}{会议审稿}
-\end{resumeSubHeadingList}
-\section{精选论文}
-\endgroup
-\begin{enumerate}[itemsep=2pt,parsep=0pt]
-  \fontsize{10}{10.5}\selectfont\interlinepenalty=10000
-  \featuredPapers\otherPapers\preprints
-\end{enumerate}
-\titlespacing*{\section}{0pt}{11pt}{2.3ex}
-
-\section{会议经历}
-\begin{resumeSubHeadingList}
-  \setlength{\itemsep}{1pt}
-  \resumeSubheading{International Conference On Computational Optimization
-                    (ICOMP 2026)}{Casablanca, Morocco}{Poster
-                    Presentation}{Nov. 3 - 6, 2026}
-  \resumeSubheading{\nth{21} International Symposium on Dynamic Games and Applications (ISDG 2026)}{Istanbul, Turkey}{Oral Presentation}{July. 20 - 23, 2026}
-  \resumeSubheading{Mathematical Optimization Theory and Operations Research
-                    (MOTOR 2026)}{Irkutsk, Russia}{Oral Presentation}{July. 06
-                    - 10, 2026}
-  \resumeSubheading{International Conference On Computational Optimization
-                    (ICOMP 2025)}{Abu Dhabi, UAE}{Poster Presentation}{Oct. 17
-                    - 19, 2025}
-  \resumeSubheading{Mathematical Optimization Theory and Operations Research
-                    (MOTOR 2025)}{Novosibirsk, Russia}{Oral Presentation}{July.
-                    07 - 11, 2025}
-  \resumeSubheading{Game Theory and Management (GTM 2025)}{Saint Petersburg,
-                    Russia}{Oral Presentation}{July. 2 - 4, 2025}
-  \resumeSubheading{\nth{14} International Society of Dynamic Games (ISDG) Workshop}{Yerevan, Armenia}{Oral Presentation}{June. 11 - 13, 2025}
-  \resumeSubheading{International Conference On Computational Optimization
-                    (ICOMP 2024)}{Innopolis, Russia}{Visitor}{Oct. 10 - Oct.
-                    12, 2024}
-  \resumeSubheading{Mathematical Optimization Theory and Operations Research
-                    (MOTOR 2024)}{Omsk, Russia}{Oral Presentation}{June. 30 -
-                    July. 06, 2024}
-  \resumeSubheading{Game Theory and Management (GTM 2024)}{Saint Petersburg,
-                    Russia}{Oral Presentation}{June. 26 - 28, 2024}
-  \resumeSubheading{Dynamics of Complex Networks and their Applications (DCNA
-                    2023)}{Kaliningrad, Russia}{Poster Presentation}{Sep. 18 -
-                    20, 2023}
-  \resumeSubheading{Game Theory and Management (GTM 2023)}{Saint Petersburg,
-                    Russia}{Oral Presentation}{June. 28 - 30, 2023}
-    % \resumeSubheading{Control Processes and Stability 2022}{Saint Petersburg,
-    % Russia}{Oral Presentation}{Apr. 4 - 8, 2022} \resumeSubheading{Control
-    % Processes and Stability 2021}{Saint Petersburg, Russia}{Oral
-    % Presentation}{Apr. 5 - 9, 2021} \resumeSubheading{The Computing Conference
-    % 2017}{Hangzhou, China}{Visitor}{Oct. 11 - 14, 2017}
-    % \resumeSubheading{Yiban Developer Conference 2017}{Shanghai,
-    % China}{Developer}{Aug. 2017} \resumeSubheading{Language \& Intelligence
-    % Summit 2017}{Beijing, China}{Visitor}{July 23, 2017}
-\end{resumeSubHeadingList}
-
-\section{荣誉与奖项}
-\setlength{\tabcolsep}{6.0pt}
-\renewcommand{\arraystretch}{1.02}
-\fontsize{8.5}{11}\selectfont
-\awardsTable{
-  \awardsTableRow{\aijnews{AI Journey（Guardian of Truth 赛道）}}{团队第一名}{全球}{Sber}{2026年11月} \\
-  \awardsTableRow{第二届 IMC 挑战赛 B 题}{三等奖}{全球}{华为公司\enspace \imcfirst{第一轮} $|$ \imcsecond{第二轮}}{2026年08月} \\
-  \awardsTableRow{杰出贡献者}{-}{华为公司}{华为切比雪夫研究中心 ADN AI实验室}{2025年12月} \\
-  \awardsTableRow{\aioptnews{AI4OPT 竞赛最佳论文奖}}{第一名}{ASCOMP}{ASCOMP 秋季学校}{2025年10月} \\
-  \awardsTableRow{公共开发之星}{-}{华为公司}{公共开发部}{2024年10月} \\
-  \awardsTableRow{公共开发之星}{-}{华为公司}{公共开发部}{2023年06月} \\
-  \awardsTableRow{公共开发之星}{-}{华为公司}{公共开发部}{2022年10月} \\
-  \awardsTableRow{总裁奖（团队）}{-}{华为公司}{MAE-M}{2021年12月} \\
-  \awardsTableRow{优秀毕业证书}{-}{学校}{圣彼得堡国立大学}{2021年06月} \\
-  \awardsTableRow{优秀毕业论文（设计）}{-}{学校}{延安大学}{2019年06月} \\
-  \awardsTableRow{优秀毕业生}{-}{学校}{延安大学}{2019年06月} \\
-  \awardsTableRow{优秀学生奖学金}{-}{学校}{延安大学}{2018年12月} \\
-  \awardsTableRow{中国软件杯大赛}{三等奖}{全国}{中国软件杯组委会}{2018年10月} \\
-  \awardsTableRow{计算机设计大赛}{三等奖}{西北赛区}{西北大学（中国）}{2018年05月} \\
-  \awardsTableRow{数学建模竞赛}{二等奖}{陕西省}{中国工业与应用数学学会}{2017年12月} \\
-  \awardsTableRow{数学竞赛}{三等奖}{陕西省}{中国数学会}{2016年11月} \\ \hline }
 
 \end{document}

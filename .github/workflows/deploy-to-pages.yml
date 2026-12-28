@@ -39,9 +39,12 @@ jobs:
           pdf2htmlEX --process-outline 1 --fallback 1 --bg-format svg --zoom 1.3 --process-type3 1 --dest-dir out/ru ru_index.pdf
           mv out/ru/ru_index.html out/ru/index.html
 
+      - name: Add language navigation and downloadable PDFs
+        run: python3 web/prepare.py out
+
       - name: Publish the web pages
         uses: peaceiris/actions-gh-pages@v3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./out
-          cname: cv.zhaochi.ru
+          cname: cv.zhaochi.net

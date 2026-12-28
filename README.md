@@ -1,8 +1,12 @@
 # cv
 
-Source for my LaTeX CV. The latest HTML version built from this repository is available:
-- English version: [cv.zhaochi.ru](https://cv.zhaochi.ru)
-- Chinese version: [cv.zhaochi.ru/cn](https://cv.zhaochi.ru/cn)
+Source for my LaTeX CV. The website uses stable URLs for each language.
+
+| Language | Web | PDF |
+| --- | --- | --- |
+| English | [cv.zhaochi.net](https://cv.zhaochi.net/) | [cv.pdf](https://cv.zhaochi.net/cv.pdf) |
+| Chinese | [cv.zhaochi.net/cn](https://cv.zhaochi.net/cn/) | [cn/cv.pdf](https://cv.zhaochi.net/cn/cv.pdf) |
+| Russian | [cv.zhaochi.net/ru](https://cv.zhaochi.net/ru/) | [ru/cv.pdf](https://cv.zhaochi.net/ru/cv.pdf) |
 
 ## Building the CV
 
@@ -46,7 +50,13 @@ It is also convenient to use the [LaTeX Workshop](https://marketplace.visualstud
 
 ## CI/CD
 
-This repository uses GitHub Actions to deploy the HTML version to GitHub Pages. The workflow configuration is stored in [`.github/workflows/deploy-to-pages.yml`](.github/workflows/deploy-to-pages.yml). It uses [pdf2htmlEX](https://github.com/pdf2htmlEX/pdf2htmlEX) to convert the PDF to HTML.
+Run `make` and commit the updated root PDFs alongside the LaTeX sources.
+On push, the [Pages workflow](.github/workflows/deploy-to-pages.yml) converts
+those PDFs to HTML with [pdf2htmlEX](https://github.com/pdf2htmlEX/pdf2htmlEX).
+Then `python3 web/prepare.py out` adds the language switcher and download
+button and copies each original PDF alongside its HTML page as `cv.pdf`.
+The personal site can link to the English web page alone or also offer the
+PDF directly. Both URLs stay the same across updates.
 
 ## License
 

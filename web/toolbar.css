@@ -1,0 +1,50 @@
+#cv-toolbar { display: none; }
+
+@media screen {
+  #cv-toolbar {
+    position: fixed;
+    inset: 0 0 auto;
+    height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0 clamp(8px, 2vw, 28px);
+    background: white;
+    font: 500 14px/1.2 system-ui, sans-serif;
+  }
+  #cv-toolbar a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    height: 36px;
+    color: #475569;
+    text-decoration: none;
+    border-radius: 6px;
+  }
+  #cv-toolbar a:hover { background: #edf2f8; }
+  #cv-toolbar a[aria-current] {
+    color: #163961;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+  }
+  #cv-toolbar .cv-download {
+    margin-left: 12px;
+    padding: 0 13px;
+    gap: 7px;
+    background: #163961;
+    color: white;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  #cv-toolbar .cv-download:hover { background: #245486; }
+  #sidebar, #page-container { top: 54px; }
+  #page-container { background: #e7ebf0; }
+  .pf { box-shadow: 0 1px 5px #142b482b; }
+}
+
+@media screen and (max-width: 1080px) {
+  #sidebar { display: none; }
+  #sidebar.opened + #page-container { left: 0; }
+}
