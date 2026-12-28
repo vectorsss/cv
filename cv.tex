@@ -20,7 +20,6 @@
 \usepackage{tabularx}
 \usepackage[super]{nth}
 \usepackage{booktabs}
-\usepackage{accsupp}
 \usepackage{xifthen}
 
 %----------FONT OPTIONS----------
@@ -47,6 +46,7 @@
 \addtolength{\textwidth}{1in}
 \addtolength{\topmargin}{-.5in}
 \addtolength{\textheight}{0.85in}
+\setlength{\headwidth}{\textwidth}
 \setlength{\footskip}{14pt}
 
 \urlstyle{same}
@@ -121,7 +121,7 @@
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
 
 \newenvironment{resumeSubHeadingList}{\begin{itemize}[leftmargin=0.15in, label={}]}{\end{itemize}}
-\newenvironment{resumeItemList}{\begin{itemize}}{\end{itemize}}
+\newenvironment{resumeItemList}{\begin{itemize}[itemsep=1pt]}{\end{itemize}}
 \newenvironment{resumeItemSubList}{\begin{itemize}\setlength\itemsep{0.4em}}{\end{itemize}\vspace{-5pt}}
 
 \newcommand{\awardsTable}[1]{
@@ -131,9 +131,7 @@
 	#1
 	\end{tabularx}
 }
-\newcommand{\awardsTableRow}[6]{
-	\BeginAccSupp{method=plain, ActualText=11\string\t 21}#1 & #2 & #3 & #4 & #5\EndAccSupp{} \\
-}
+\newcommand{\awardsTableRow}[5]{#1 & #2 & #3 & #4 & #5}
 
 \fancyfoot[L]{
   \small \LaTeX\ Source: \link{https://github.com/vectorsss/cv}{github.com/vectorsss/cv} $|$ 
@@ -145,17 +143,24 @@
 %-------------------------------------------
 %%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+\fancyfoot[R]{\footnotesize\itshape Compiled on \today{}.}
+
 \begin{document}
 \begin{center}
-  \begin{flushright}
-    \footnotesize{\it Compiled on \today{}.}
-  \end{flushright}
-\end{center}
-\begin{center}
   \textbf{\huge \scshape Chi Zhao (Vector)} \\ \vspace{1pt}
-  \small \email{vector.zhaochi@gmail.com} $|$ \homepage[https://chizhao.gitlab.io]{https://chizhao.gitlab.io} $|$ \linkedin{https://www.linkedin.com/in/dandanv5} $|$ \github{https://github.com/vectorsss} $|$
+  \small \email{vector.zhaochi@gmail.com} $|$ \homepage[zhaochi.net]{https://zhaochi.net} $|$ \linkedin{https://www.linkedin.com/in/dandanv5} $|$ \github{https://github.com/vectorsss} $|$
   \researchgate{https://www.researchgate.net/profile/Chi-Zhao-4} $|$ \orcid{https://orcid.org/0000-0002-1166-7578}
 \end{center}
+
+\begingroup
+\titlespacing*{\section}{0pt}{11pt}{2.3ex}
+\section{Research Profile}
+\begin{itemize}[leftmargin=0.15in, rightmargin=0.1in, label={}, topsep=3pt]
+  \item\small I am an applied mathematician working on game theory, explainable AI, opinion dynamics, and AI for science.
+        I develop \href{https://loopgt.zhaochi.net}{open-source AI agents} for mathematical discovery
+        and use neural operators to identify material parameters in solid mechanics.
+        I have four years of industrial R\&D experience in data compression, deep learning, and software performance optimization.
+\end{itemize}
 
 \section{Education}
 \begin{resumeSubHeadingList}
@@ -178,11 +183,15 @@
     {B.S. in Computer Science (GPA: 3.1/4.0)}{Yanan, China}
 \end{resumeSubHeadingList}
 
+\setlist[itemize,1]{itemsep=2pt}
 \section{Professional Experience}
 \begin{resumeSubHeadingList}
-  \resumeSubheading
-    {Saint Petersburg State University}{Dec. 2025 -- Present}
-    {Assistant professor}{Saint Petersburg, Russia}
+  \vspace{-2pt}\item
+        \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+          \textbf{Saint Petersburg State University} & Saint Petersburg, Russia \\
+          \textit{\small Senior Research Fellow, N. F. Morozov Department of Elasticity Theory} & \textit{\small Oct. 2026 -- Present} \\
+          \textit{\small Assistant Professor, Department of Artificial Intelligence in Control Systems} & \textit{\small Dec. 2025 -- Present} \\
+        \end{tabular*}\vspace{-7pt}
   \resumeSubheading
     {Huawei Inc.}{Sep. 2021 -- Dec. 2025}
     {R\&D Engineer}{Saint Petersburg, Russia}
@@ -254,28 +263,36 @@
     {Online News Classification System Based on Convolutional Neural Network}{2018}
     {Chinese Computer Software Copyright Registration Certificate}{NO. 2831192}
 \end{resumeSubHeadingList}
+\endgroup
 
+\begingroup
+\titlespacing*{\section}{0pt}{11pt}{2.3ex}
 \section{Open Source Projects}
 \begin{resumeSubHeadingList}
 
   \resumeProjectHeading{
-    \link{https://github.com/vectorsss/shapG}{\textbf{ShapG}} $|$
-    \emph{python $\cdot$ feature importance algorithm $\cdot$ centrality
-          measures}}{}
+    \link{https://github.com/vectorsss/LoopGT}{\textbf{LoopGT}} $|$
+    \emph{Python $\cdot$ Lean $\cdot$ game theory}}{
+          \small\link{https://loopgt.zhaochi.net}{Project site} $|$
+          \link{https://arxiv.org/abs/2612.20956}{arXiv}}
   \begin{resumeItemList}
-    \resumeItem{A Python package for feature importance algorithms based on
-                Shapley values.}
-    \resumeItem{This package can also be used to calculate the centrality in
-                the graph.}
+    \resumeItem{AI agents formalize game models, propose conjectures and
+                generate proofs that Lean checks against fixed statements.}
   \end{resumeItemList}
   \resumeProjectHeading{
-    \link{https://github.com/vectorsss/helium-columnar}{\textbf{Helium}} $|$
-    \emph{Rust $\cdot$ columnar compression $\cdot$ DataFusion $\cdot$ SQL}}{}
+    \link{https://github.com/vectorsss/shapG}{\textbf{ShapG}} $|$
+    \emph{Python $\cdot$ feature importance algorithm $\cdot$ centrality
+          measures}}{}
   \begin{resumeItemList}
-    \resumeItem{A Rust columnar compression framework with composable, strongly
-                typed encoding pipelines and JSON-driven schemas.}
-    \resumeItem{Supports column pruning and SQL queries via Apache DataFusion,
-                with stripe-level filter pushdown.}
+    \resumeItem{A Python package for computing feature importance and graph
+                centrality using Shapley values.}
+  \end{resumeItemList}
+  \resumeProjectHeading{
+    \link{https://github.com/protium-data/protium}{\textbf{Protium}} $|$
+    \emph{Rust $\cdot$ columnar storage $\cdot$ DataFusion $\cdot$ DuckDB}}{}
+  \begin{resumeItemList}
+    \resumeItem{Columnar format with per-column encoding selection and SQL
+                filters that skip irrelevant data blocks.}
   \end{resumeItemList}
 \end{resumeSubHeadingList}
 
@@ -290,19 +307,19 @@
         }}
 \end{itemize}
 
-\section{Research interests}
-\begin{resumeSubHeadingList}
-  \resumeProjectHeading{
-    NLP $\cdot$ Large Language Models $\cdot$ Agentic Orchestration $\cdot$
-    AI4Science $\cdot$ Automated Scientific Discovery $\cdot$ Hallucination
-    Detection}{}
-  \resumeProjectHeading{
-    Explainable AI $\cdot$ Game Theory $\cdot$ Opinion Dynamics $\cdot$ Graph
-    Algorithms $\cdot$ Operator Learning $\cdot$ Data Compression $\cdot$
-    Optimization}{}
-\end{resumeSubHeadingList}
+\section{Research Interests}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \item\small
+        \textbf{Game Theory and Explainable AI} --- Cooperative games, Shapley values, feature attribution \\
+        \textbf{Opinion Dynamics} --- Graph algorithms, consensus, polarization, interventions in social networks \\
+        \textbf{AI for Science} --- Automated scientific discovery, formal verification, operator learning \\
+        \textbf{Data Compression} --- Columnar storage, adaptive encoding, time-series compression \\
+        \textbf{NLP and ML} --- LLMs, agent orchestration, hallucination detection, reinforcement learning, distributed optimization
+\end{itemize}
+
 \section{Teaching}
 \begin{resumeSubHeadingList}
+  \setlength{\itemsep}{1pt}
   \resumeSubheading{Optimization, Forecasting and Artificial Intelligence in
                     Industry}{Saint-Petersburg, Russia}{Lecturer}{2026}
   \resumeSubheading{Deep Learning}{Saint-Petersburg, Russia}{Lecturer}{2026}
@@ -326,8 +343,14 @@
   \end{resumeItemList}
 \end{resumeSubHeadingList}
 \section{Selected Publications}
+\endgroup
 \begin{enumerate}[itemsep=2pt,parsep=0pt]
   \fontsize{10}{10.5}\selectfont
+  \item \textbf{Zhao C.}, Chelnokova A.
+        \href{https://arxiv.org/abs/2612.10514}{When More Honesty Hurts: Robust
+          Interventions in Public-Private Opinion Networks} //
+        {\it Proceedings of the AAAI Conference on Artificial Intelligence}
+        (AAAI-27). -- 2027. -- To appear.
   \item Zhang Y., \textbf{Zhao C.}, Zhao S., Xu Z., Huang F., Petrov Yu. V.
         \href{https://doi.org/10.1016/j.ijplas.2026.104835}{Physics-verified
         operator-learning-assisted inverse parameter identification of
@@ -350,6 +373,7 @@
 
 \section{Conferences}
 \begin{resumeSubHeadingList}
+  \setlength{\itemsep}{1pt}
   \resumeSubheading{International Conference On Computational Optimization
                     (ICOMP 2026)}{Casablanca, Morocco}{Poster
                     Presentation}{Nov. 3 - 6, 2026}

@@ -20,7 +20,6 @@
 \usepackage{tabularx}
 \usepackage[super]{nth}
 \usepackage{booktabs}
-\usepackage{accsupp}
 \usepackage{xifthen}
 \usepackage{fontspec}
 
@@ -41,6 +40,7 @@
 \addtolength{\textwidth}{1in}
 \addtolength{\topmargin}{-.5in}
 \addtolength{\textheight}{0.85in}
+\setlength{\headwidth}{\textwidth}
 \setlength{\footskip}{14pt}
 
 \urlstyle{same}
@@ -115,7 +115,7 @@
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
 
 \newenvironment{resumeSubHeadingList}{\begin{itemize}[leftmargin=0.15in, label={}]}{\end{itemize}}
-\newenvironment{resumeItemList}{\begin{itemize}}{\end{itemize}}
+\newenvironment{resumeItemList}{\begin{itemize}[itemsep=1pt]}{\end{itemize}}
 \newenvironment{resumeItemSubList}{\begin{itemize}\setlength\itemsep{0.4em}}{\end{itemize}\vspace{-5pt}}
 
 \newcommand{\awardsTable}[1]{
@@ -125,9 +125,7 @@
 	#1
 	\end{tabularx}
 }
-\newcommand{\awardsTableRow}[6]{
-	\BeginAccSupp{method=plain, ActualText=11\string\t 21}#1 & #2 & #3 & #4 & #5\EndAccSupp{} \\
-}
+\newcommand{\awardsTableRow}[5]{#1 & #2 & #3 & #4 & #5}
 
 \fancyfoot[L]{
   \small \LaTeX\ исходный код: \link{https://github.com/vectorsss/cv}{github.com/vectorsss/cv} $|$
@@ -139,17 +137,24 @@
 %-------------------------------------------
 %%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
+\fancyfoot[R]{\footnotesize\itshape Дата компиляции: \today{}}
+
 \begin{document}
 \begin{center}
-  \begin{flushright}
-    \footnotesize{\it Дата компиляции: \today{}}
-  \end{flushright}
-\end{center}
-\begin{center}
   \textbf{\huge \scshape Чжао Чи (Vector)} \\ \vspace{1pt}
-  \small \email{vector.zhaochi@gmail.com} $|$ \homepage[https://chizhao.gitlab.io]{https://chizhao.gitlab.io} $|$ \linkedin{https://www.linkedin.com/in/dandanv5} $|$ \github{https://github.com/vectorsss} $|$
+  \small \email{vector.zhaochi@gmail.com} $|$ \homepage[zhaochi.net]{https://zhaochi.net} $|$ \linkedin{https://www.linkedin.com/in/dandanv5} $|$ \github{https://github.com/vectorsss} $|$
   \researchgate{https://www.researchgate.net/profile/Chi-Zhao-4} $|$ \orcid{https://orcid.org/0000-0002-1166-7578}
 \end{center}
+
+\begingroup
+\titlespacing*{\section}{0pt}{11pt}{2.3ex}
+\section{Научный профиль}
+\begin{itemize}[leftmargin=0.15in, rightmargin=0.1in, label={}, topsep=3pt]
+  \item\small Я математик-прикладник, исследую теорию игр, объяснимый ИИ, динамику мнений и применение ИИ в науке.
+        Я разрабатываю \href{https://loopgt.zhaochi.net}{ИИ-агентов с открытым исходным кодом} для поиска новых математических результатов
+        и применяю нейронные операторы для определения параметров материалов в механике твёрдого тела.
+        Четыре года занимался промышленными НИОКР в области сжатия данных, глубокого обучения и оптимизации ПО.
+\end{itemize}
 
 \section{Образование}
 \begin{resumeSubHeadingList}
@@ -172,11 +177,15 @@
     {Бакалавриат, информатика (средний балл: 3,1/4,0)}{Яньань, Китай}
 \end{resumeSubHeadingList}
 
+\setlist[itemize,1]{itemsep=2pt}
 \section{Опыт работы}
 \begin{resumeSubHeadingList}
-  \resumeSubheading
-    {Санкт-Петербургский государственный университет}{дек. 2025 -- н.в.}
-    {Ассистент}{Санкт-Петербург, Россия}
+  \vspace{-2pt}\item
+        \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+          \textbf{Санкт-Петербургский государственный университет} & Санкт-Петербург, Россия \\
+          \textit{\small Старший научный сотрудник, кафедра теории упругости им. Н. Ф. Морозова} & \textit{\small окт. 2026 -- н.в.} \\
+          \textit{\small Ассистент, кафедра искусственного интеллекта в системах управления} & \textit{\small дек. 2025 -- н.в.} \\
+        \end{tabular*}\vspace{-7pt}
   \resumeSubheading
     {Huawei Inc.}{сент. 2021 -- дек. 2025}
     {Инженер-исследователь}{Санкт-Петербург, Россия}
@@ -185,6 +194,7 @@
     {Инженер-программист}{Яньань, Китай}
 
 \end{resumeSubHeadingList}
+\setlist[itemize,1]{itemsep=2pt,parsep=2pt}
 \section{Научно-исследовательские проекты}
 \begin{resumeSubHeadingList}
   \resumeSubheading
@@ -236,26 +246,35 @@
     {Система классификации онлайн-новостей на основе свёрточной нейронной сети}{2018}
     {Свидетельство о регистрации программного обеспечения (Китай)}{№ 2831192}
 \end{resumeSubHeadingList}
+\endgroup
 
+\begingroup
+\titlespacing*{\section}{0pt}{11pt}{2.3ex}
 \section{Проекты с открытым исходным кодом}
 \begin{resumeSubHeadingList}
 
   \resumeProjectHeading{
-    \link{https://github.com/vectorsss/shapG}{\textbf{ShapG}} $|$
-    \emph{python $\cdot$ алгоритм важности признаков $\cdot$ меры
-          центральности}}{}
+    \link{https://github.com/vectorsss/LoopGT}{\textbf{LoopGT}} $|$
+    \emph{Python $\cdot$ Lean $\cdot$ теория игр}}{
+          \small\link{https://loopgt.zhaochi.net}{Сайт проекта} $|$
+          \link{https://arxiv.org/abs/2612.20956}{arXiv}}
   \begin{resumeItemList}
-    \resumeItem{Python-пакет для алгоритмов важности признаков на основе
-                значений Шепли.}
-    \resumeItem{Пакет также может использоваться для вычисления центральности
-      в графах.}
+    \resumeItem{ИИ-агенты формализуют модели игр, выдвигают гипотезы и строят доказательства, которые проверяет Lean.}
   \end{resumeItemList}
   \resumeProjectHeading{
-    \link{https://github.com/vectorsss/helium-columnar}{\textbf{Helium}} $|$
-    \emph{Rust $\cdot$ сжатие по столбцам $\cdot$ DataFusion $\cdot$ SQL}}{}
+    \link{https://github.com/vectorsss/shapG}{\textbf{ShapG}} $|$
+    \emph{Python $\cdot$ алгоритм важности признаков $\cdot$ меры
+          центральности}}{}
   \begin{resumeItemList}
-    \resumeItem{Фреймворк сжатия по столбцам на Rust с компонуемыми строго типизированными конвейерами кодирования и схемами в JSON.}
-    \resumeItem{Поддерживает выборочное чтение столбцов и SQL-запросы через Apache DataFusion с фильтрацией на уровне полос данных.}
+    \resumeItem{Python-пакет для оценки важности признаков и центральности
+                вершин графа на основе значений Шепли.}
+  \end{resumeItemList}
+  \resumeProjectHeading{
+    \link{https://github.com/protium-data/protium}{\textbf{Protium}} $|$
+    \emph{Rust $\cdot$ колоночное хранение $\cdot$ DataFusion $\cdot$
+          DuckDB}}{}
+  \begin{resumeItemList}
+    \resumeItem{Колоночный формат с подбором кодировки для каждого столбца и пропуском ненужных блоков при SQL-запросах.}
   \end{resumeItemList}
 \end{resumeSubHeadingList}
 
@@ -271,17 +290,18 @@
 \end{itemize}
 
 \section{Научные интересы}
-\begin{resumeSubHeadingList}
-  \resumeProjectHeading{
-    NLP $\cdot$ Большие языковые модели $\cdot$ Оркестрация агентов $\cdot$ ИИ
-    для науки $\cdot$ Автоматизация научных открытий $\cdot$ Детекция
-    галлюцинаций}{}
-  \resumeProjectHeading{
-    Объяснимый ИИ $\cdot$ Теория игр $\cdot$ Динамика мнений $\cdot$ Алгоритмы на графах $\cdot$
-    Обучение операторов $\cdot$ Сжатие данных $\cdot$ Оптимизация}{}
-\end{resumeSubHeadingList}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \item\small
+        \textbf{Теория игр и объяснимый ИИ} --- Кооперативные игры, вектор Шепли, оценка вклада признаков \\
+        \textbf{Динамика мнений} --- Алгоритмы на графах, консенсус, поляризация, управление мнениями в социальных сетях \\
+        \textbf{ИИ для науки} --- Автоматизация научных открытий, формальная верификация, обучение операторов \\
+        \textbf{Сжатие данных} --- Колоночное хранение, адаптивное кодирование, сжатие временных рядов \\
+        \textbf{NLP и МО} --- LLM, оркестрация агентов, поиск галлюцинаций, обучение с подкреплением, распределённая оптимизация
+\end{itemize}
+
 \section{Преподавание}
 \begin{resumeSubHeadingList}
+  \setlength{\itemsep}{1pt}
   \resumeSubheading{Optimization, Forecasting and Artificial Intelligence in
                     Industry}{Санкт-Петербург, Россия}{Преподаватель}{2026}
   \resumeSubheading{Deep Learning}{Санкт-Петербург,
@@ -307,8 +327,14 @@
   \end{resumeItemList}
 \end{resumeSubHeadingList}
 \section{Избранные публикации}
+\endgroup
 \begin{enumerate}[itemsep=2pt,parsep=0pt]
   \fontsize{10}{10.5}\selectfont
+  \item \textbf{Zhao C.}, Chelnokova A.
+        \href{https://arxiv.org/abs/2612.10514}{When More Honesty Hurts: Robust
+          Interventions in Public-Private Opinion Networks} //
+        {\it Proceedings of the AAAI Conference on Artificial Intelligence}
+        (AAAI-27). -- 2027. -- To appear.
   \item Zhang Y., \textbf{Zhao C.}, Zhao S., Xu Z., Huang F., Petrov Yu. V.
         \href{https://doi.org/10.1016/j.ijplas.2026.104835}{Physics-verified
         operator-learning-assisted inverse parameter identification of
@@ -322,7 +348,6 @@
   \item \textbf{Zhao C.}, Liu J., Parilina E. M. The Shapley Value Contribution to Explainable Artificial Intelligence: A Comprehensive Survey // {\it Dynamic Games and Applications.} -- 2025. -- Oct. -- P. 1-38. {\bf (Q2, IF (2025): 1.3)}
   \item \textbf{Zhao C.}, Liu J., Parilina E. M. Complete-to-Sparse: A Novel Graph Construction Strategy for Efficient ShapG // {\it Mathematical Optimization Theory and Operations Research}. -- Cham : Springer Nature Switzerland. -- 2025. -- P. 180–194.
   \item \textbf{Zhao C.}, Liu J., Parilina E. M. ShapG: new feature importance method based on the Shapley value // {\it Engineering Applications of Artificial Intelligence.} -- 2025. -- May. -- Vol. 148, 110409. {\bf (Q1, IF: 8.0)}
-        \newpage
   \item \textbf{Zhao C.}, Parilina E. M. Centrality measures and opinion dynamics in two-layer networks with replica nodes // {\it Computers and Operations Research.} -- 2026. -- Jan. -- Vol. 185, 107245. {\bf (Q1, IF: 4.3)}
   \item \textbf{Zhao C.}, Parilina E. M. Analysis of consensus time and winning rate in two-layer networks with hypocrisy of different structures // {\it Vestnik of Saint Petersburg University. Applied Mathematics. Computer Science. Control Processes.} -- 2024. -- Vol. 20, no. 2. -- P. 170-192.
   \item \textbf{Zhao C.}, Parilina E. M. Opinion Dynamics in Two-Layer Networks with Hypocrisy // {\it Journal of the Operations Research Society of China}. -- 2024. -- Mar. -- Vol. 12, no. 1. -- P. 109-132. {\bf (Q2, IF (2025): 1.0)}
@@ -332,6 +357,7 @@
 
 \section{Конференции}
 \begin{resumeSubHeadingList}
+  \setlength{\itemsep}{1pt}
   \resumeSubheading{International Conference On Computational Optimization
                     (ICOMP 2026)}{Casablanca, Morocco}{Poster
                     Presentation}{Nov. 3 - 6, 2026}
