@@ -76,11 +76,18 @@
 \section{Проекты с открытым исходным кодом}
 \begin{resumeSubHeadingList}
   \small
-  \item \link{https://github.com/vectorsss/LoopGT}{\textbf{LoopGT}}\interestsep ИИ-агенты выдвигают гипотезы в теории игр и строят доказательства для проверки в Lean.
-        \hfill\link{https://loopgt.zhaochi.net}{Сайт проекта}\interestsep \link{https://arxiv.org/abs/2612.20956}{arXiv}
-  \item \link{https://github.com/vectorsss/shapG}{\textbf{ShapG}}\interestsep Пакет Python для оценки важности признаков и центральности вершин на основе значений Шепли.\hfill\link{https://doi.org/10.1016/j.engappai.2025.110409}{Статья}
-  \item \link{https://github.com/protium-data/protium}{\textbf{Protium}}\interestsep Колоночный формат на Rust. На \link{https://github.com/protium-data/protium\#readme}{11 таблицах DoNext} файлы на \textbf{33--83\%} меньше, чем в Parquet.
-        \hfill\protiumsite{Сайт проекта}
+  \openSourceProject{https://github.com/vectorsss/LoopGT}{LoopGT}
+  {Система автоматизированного поиска теорем в теории игр.}
+  {\link{https://loopgt.zhaochi.net}{Сайт проекта}\interestsep \link{https://arxiv.org/abs/2612.20956}{arXiv}}
+  {ИИ-агенты формализуют игры, выдвигают гипотезы и строят доказательства, которые проверяет Lean.}
+  \openSourceProject{https://github.com/vectorsss/shapG}{ShapG}
+  {Пакет Python для оценки важности признаков и центральности вершин на основе значений Шепли.}
+  {\link{https://doi.org/10.1016/j.engappai.2025.110409}{Статья}}
+  {На малых графах значения вычисляются точно, на больших оцениваются методом локального поиска.}
+  \openSourceProject{https://github.com/protium-data/protium}{Protium}
+  {Колоночный формат хранения данных на Rust с поддержкой SQL через расширение DuckDB.}
+  {\protiumsite{Сайт проекта}}
+  {В тестах на \link{https://github.com/protium-data/protium\#readme}{11 таблицах DoNext} файлы Protium оказались на \textbf{33--83\%} меньше файлов Parquet.}
 \end{resumeSubHeadingList}
 
 \section{Избранные публикации}

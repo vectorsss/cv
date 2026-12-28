@@ -77,11 +77,18 @@
 \section{开源项目}
 \begin{resumeSubHeadingList}
   \small
-  \item \link{https://github.com/vectorsss/LoopGT}{\textbf{LoopGT}}\interestsep AI 智能体提出博弈论猜想并生成证明，由 Lean 验证。
-        \hfill\link{https://loopgt.zhaochi.net}{项目主页}\interestsep \link{https://arxiv.org/abs/2612.20956}{arXiv}
-  \item \link{https://github.com/vectorsss/shapG}{\textbf{ShapG}}\interestsep 基于 Shapley 值计算特征重要性和图中节点中心性的 Python 包。\hfill\link{https://doi.org/10.1016/j.engappai.2025.110409}{论文}
-  \item \link{https://github.com/protium-data/protium}{\textbf{Protium}}\interestsep 用 Rust 实现的列式存储格式。在 \link{https://github.com/protium-data/protium\#readme}{DoNext 的 11 张表}上，文件比 Parquet 小 \textbf{33\%--83\%}。
-        \hfill\protiumsite{项目主页}
+  \openSourceProject{https://github.com/vectorsss/LoopGT}{LoopGT}
+  {面向博弈论研究的自动化数学发现系统。}
+  {\link{https://loopgt.zhaochi.net}{项目主页}\interestsep \link{https://arxiv.org/abs/2612.20956}{arXiv}}
+  {AI 智能体将博弈模型形式化，提出猜想并生成证明，再由 Lean 核验该证明是否满足原命题。}
+  \openSourceProject{https://github.com/vectorsss/shapG}{ShapG}
+  {基于 Shapley 值评估特征重要性和节点中心性的 Python 包。}
+  {\link{https://doi.org/10.1016/j.engappai.2025.110409}{论文}}
+  {在小规模图上精确计算 Shapley 值，在大规模图上通过局部搜索估计各节点的贡献。}
+  \openSourceProject{https://github.com/protium-data/protium}{Protium}
+  {用 Rust 实现的列式存储格式，可通过 DuckDB 扩展直接使用 SQL 查询。}
+  {\protiumsite{项目主页}}
+  {在 \link{https://github.com/protium-data/protium\#readme}{DoNext 的 11 张表}上进行基准测试，Protium 文件比 Parquet 文件小 \textbf{33\%--83\%}。}
 \end{resumeSubHeadingList}
 
 \section{精选论文}

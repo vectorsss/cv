@@ -73,11 +73,18 @@
 \section{Open Source Projects}
 \begin{resumeSubHeadingList}
   \small
-  \item \link{https://github.com/vectorsss/LoopGT}{\textbf{LoopGT}}\interestsep AI agents propose conjectures in game theory and generate proofs that Lean checks.
-        \hfill\link{https://loopgt.zhaochi.net}{Project site}\interestsep \link{https://arxiv.org/abs/2612.20956}{arXiv}
-  \item \link{https://github.com/vectorsss/shapG}{\textbf{ShapG}}\interestsep Python package for computing feature importance and graph centrality using Shapley values.\hfill\link{https://doi.org/10.1016/j.engappai.2025.110409}{Paper}
-  \item \link{https://github.com/protium-data/protium}{\textbf{Protium}}\interestsep Rust columnar format. Files were \textbf{33--83\% smaller} than Parquet files on \link{https://github.com/protium-data/protium\#readme}{11 DoNext tables}.
-        \hfill\protiumsite{Project site}
+  \openSourceProject{https://github.com/vectorsss/LoopGT}{LoopGT}
+  {A Discovery Loop for Game Theory Research}
+  {\link{https://loopgt.zhaochi.net}{Project site}\interestsep \link{https://arxiv.org/abs/2612.20956}{arXiv}}
+  {AI agents formalize games, propose conjectures and generate proofs that Lean checks against the original statements.}
+  \openSourceProject{https://github.com/vectorsss/shapG}{ShapG}
+  {A Python package for ranking features and measuring node centrality with Shapley values.}
+  {\link{https://doi.org/10.1016/j.engappai.2025.110409}{Paper}}
+  {It computes exact values on small graphs and uses local search to estimate them on larger graphs.}
+  \openSourceProject{https://github.com/protium-data/protium}{Protium}
+  {A columnar storage format written in Rust, with SQL support through a DuckDB extension.}
+  {\protiumsite{Project site}}
+  {In benchmarks on \link{https://github.com/protium-data/protium\#readme}{11 DoNext tables}, Protium files were \textbf{33--83\% smaller} than Parquet files.}
 \end{resumeSubHeadingList}
 
 \section{Selected Publications}

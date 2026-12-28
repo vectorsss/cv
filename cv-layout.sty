@@ -82,6 +82,11 @@
 \newcommand{\resumeProjectHeading}[2]{
   \item {\small\ignorespaces#1}\hfill #2}
 
+% Repository, name, summary, links, and a second line aligned with the summary.
+\newcommand{\openSourceProject}[5]{
+  \item \makebox[4.6em][l]{\link{#1}{\textbf{#2}}}\textcolor{interestline}{\textbar}\hspace{.65em}#3\hfill\mbox{#4}\\*
+  \hspace*{4.6em}\phantom{\textbar}\hspace{.65em}#5}
+
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
 
 \newenvironment{resumeSubHeadingList}{
